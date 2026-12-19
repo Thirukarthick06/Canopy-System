@@ -1,0 +1,212 @@
+# ============================================================
+# CanopyNet — Comprehensive Git Ignore Rules
+# Datasets, model weights, credentials, and build artifacts
+# ============================================================
+
+# --------------------------------------------------
+# DATASETS — Audio files (ALL audio formats)
+# --------------------------------------------------
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aiff
+*.aif
+*.wma
+*.m4a
+*.aac
+
+# --------------------------------------------------
+# DATASETS — Image files (ALL image formats)
+# --------------------------------------------------
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.tif
+*.webp
+*.bmp
+*.gif
+*.ico
+*.psd
+*.raw
+*.cr2
+*.nef
+*.heic
+*.heif
+
+# --------------------------------------------------
+# DATASETS — Video & large media files
+# --------------------------------------------------
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.m4v
+*.gifv
+
+# --------------------------------------------------
+# DATASETS — Raw & processed data directories
+# --------------------------------------------------
+dataset/raw/**
+dataset/processed/**
+dataset/metadata/**
+datasets/**
+
+# Note: Folder STRUCTURE is preserved via .gitkeep files.
+# The above patterns ignore ALL file contents within dataset dirs.
+
+# --------------------------------------------------
+# MODEL CHECKPOINTS & WEIGHTS
+# --------------------------------------------------
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+*.safetensors
+*.bin
+*.pb
+*.torch
+*.weights
+
+# Model output directories (contents ignored, structure via .gitkeep)
+models/**
+outputs/**
+
+# --------------------------------------------------
+# TRAINING OUTPUTS & GENERATED PREDICTIONS
+# --------------------------------------------------
+checkpoints/**
+predictions/**
+results/**
+logs/
+log/
+
+# --------------------------------------------------
+# PYTHON CACHE & VIRTUAL ENVIRONMENTS
+# --------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+.installed.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# --------------------------------------------------
+# JUPYTER NOTEBOOK CHECKPOINTS
+# --------------------------------------------------
+.ipynb_checkpoints/
+__notebook_checkpoints__/
+
+# --------------------------------------------------
+# MACOS SYSTEM FILES
+# --------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Trashes
+
+# --------------------------------------------------
+# IDE & EDITOR FILES
+# --------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+.workspaces
+
+# JetBrains PyCharm
+*.iml
+
+# VS Code
+*.user.local.json
+
+# --------------------------------------------------
+# ENVIRONMENT FILES & API KEYS
+# --------------------------------------------------
+.env
+.env.*
+!.env.example
+.env.local
+.env.production
+
+# API keys & credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+credentials/
+secrets/
+api_keys.txt
+service-account-*.json
+
+# Adaption Labs credentials
+adaption_credentials/
+.adaption/
+adaption_api_key*
+adaption_token*
+
+# --------------------------------------------------
+# LOGS & TEMPORARY FILES
+# --------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+tmp/
+temp/
+
+# --------------------------------------------------
+# DOCKER (if used)
+# --------------------------------------------------
+.docker/
+.dockerignore
+
+# --------------------------------------------------
+# TERRAFORM / INFRASTRUCTURE (if used)
+# --------------------------------------------------
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# --------------------------------------------------
+# DATA VERSION CONTROL (DVC) — if used
+# --------------------------------------------------
+.dvc/cache
+.dvc/plots
