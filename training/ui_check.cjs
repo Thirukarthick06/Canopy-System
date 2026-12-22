@@ -1,0 +1,77 @@
+// Requires playwright-core in the project tool cache and installed Chrome.
+const {chromium}=require('../.cache/node_modules/playwright-core')
+const assert=require('node:assert/strict')
+async function check(){
+  const browser=await chromium.launch({channel:'chrome',headless:true})
+  try{
+    const page=await browser.newPage()
+    const errors=[]
+    await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8021/')||route.request().url().startsWith('blob:')?route.continue():route.abort())
+    page.on('pageerror',e=>errors.push(e.message))
+    await page.goto('http://127.0.0.1:8021')
+    for(const [kind,path] of process.env.DASH_ONLY?[]:[['audio','samples/audio/bird.ogg'],['image','samples/images/dog.jpg']]){
+      await page.click('#'+kind)
+      await page.setInputFiles('#file',path)
+      await page.click('#analyse')
+      await page.waitForFunction(()=>document.querySelector('#results').innerText.includes('Custom · closed set'),null,{timeout:180000})
+      const text=await page.innerText('#results')
+      assert(text.includes(kind==='audio'?'Native Perch':'Native SpeciesNet'))
+      assert(text.includes('Closest prototype'))
+      if(kind==='audio')await page.waitForSelector('#spectrum',{state:'visible'})
+      if(kind==='audio')assert(text.includes('Biological activity')&&text.includes('Five-second windows'))
+      else{
+        assert(await page.locator('#boxes > *').count()>0)
+        await page.uncheck('#show')
+        assert(await page.isHidden('#boxes'))
+      }
+      console.log(kind,'native and custom passed')
+      for(const [label,state] of (kind==='audio'?[['Coyote','known'],['Steller’s jay','unfamiliar'],['Washing machine','environment']]:[['Coyote','known'],['Plains zebra','unfamiliar']])){
+        await page.selectOption('#preset',{label})
+        await page.waitForFunction(()=>!window.currentResult&&document.querySelector('#preset').value==='')
+        await page.click('#analyse')
+        await page.waitForFunction(()=>window.currentResult,null,{timeout:120000})
+        const output=await page.evaluate(()=>window.currentResult)
+        const decisions=kind==='audio'?[output.open_set]:output.regions.map(r=>r.open_set)
+        assert(decisions.some(d=>d.state===state),label+' '+JSON.stringify(decisions))
+        console.log(label,state,'verified')
+      }
+    }
+    await page.click('#scenario summary')
+    await page.waitForSelector('#example .tip')
+    assert((await page.innerText('#example')).includes('corroboration'))
+    const view=name=>page.click('[data-view="'+name+'"]')
+    await view('discovery')
+    await page.waitForSelector('#discoveries audio')
+    await page.selectOption('#space','image')
+    await page.waitForSelector('#discoveries img')
+    assert((await page.textContent('#discoveries')).includes('Adaption Adaptive Data'))
+    await page.selectOption('#queue','uncertain')
+    await page.waitForFunction(()=>!document.querySelector('.scatter'))
+    await view('ghost')
+    await page.waitForSelector('#heat button',{timeout:45000})
+    assert.equal(await page.locator('#heat button').count(),1200)
+    await page.selectOption('#region','NORTH')
+    await page.selectOption('#partition','BLIND')
+    await page.selectOption('#wave','W1')
+    await page.selectOption('#taxon','SP02')
+    assert.equal(await page.locator('#heat button').count(),20)
+    await page.selectOption('#site','SITE-026')
+    assert.equal(await page.locator('#heat button').count(),1)
+    await page.click('#biasCase')
+    assert((await page.innerText('#historyView')).includes('apparent decline'))
+    await page.click('#lossCase')
+    assert((await page.innerText('#historyView')).includes('probable loss'))
+    await view('field')
+    await page.waitForSelector('#field tbody tr')
+    assert.equal(await page.locator('#field tbody tr').count(),25)
+    assert((await page.innerText('#field')).includes('30 / 30'))
+    await page.setViewportSize({width:390,height:844})
+    for(const name of ['field','ghost','discovery','lab']){
+      await view(name)
+      assert(await page.evaluate(()=>document.body.scrollWidth<=innerWidth+2),name+' mobile overflow')
+    }
+    console.log('PASS offline four views, spectrum, filters, synthetic evidence, Adaption notes, mobile widths')
+    assert.deepEqual(errors,[])
+  }finally{await browser.close()}
+}
+check().catch(e=>{console.error(e);process.exitCode=1})

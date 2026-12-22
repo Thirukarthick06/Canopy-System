@@ -1,0 +1,4110 @@
+{
+ "validation_clean_all": {
+  "native": {
+   "n": 135,
+   "accuracy": 0.9555555555555556,
+   "top3": 0.9777777777777777,
+   "macro_precision": 1.0,
+   "macro_recall": 0.9527417027417027,
+   "macro_f1": 0.9745151307082226,
+   "weighted_f1": 0.9760418567057968,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 17,
+      "Vulpes vulpes": 1,
+      "miss": 2,
+      "Odocoileus virginianus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 135,
+   "accuracy": 0.9777777777777777,
+   "top3": 0.9777777777777777,
+   "macro_precision": 1.0,
+   "macro_recall": 0.9761904761904762,
+   "macro_f1": 0.9876016260162602,
+   "weighted_f1": 0.9884281842818429,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9047619047619048,
+     "f1": 0.95,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 19,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 22
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 135,
+   "accuracy": 0.9629629629629629,
+   "top3": 0.9777777777777777,
+   "macro_precision": 0.9844877344877344,
+   "macro_recall": 0.961038961038961,
+   "macro_f1": 0.9719176818014028,
+   "weighted_f1": 0.9734371026619089,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9047619047619048,
+     "f1": 0.95,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 19,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9090909090909091,
+     "f1": 0.9523809523809523,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 20,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9523809523809523,
+     "recall": 0.9523809523809523,
+     "f1": 0.9523809523809523,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 135,
+   "accuracy": 0.9703703703703703,
+   "top3": 0.9777777777777777,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9686147186147186,
+   "macro_f1": 0.9801795577332321,
+   "weighted_f1": 0.981013446436625,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9047619047619048,
+     "f1": 0.95,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 19,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 135,
+   "accuracy": 0.9703703703703703,
+   "top3": 0.9777777777777777,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9686147186147186,
+   "macro_f1": 0.9801795577332321,
+   "weighted_f1": 0.981013446436625,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9047619047619048,
+     "f1": 0.95,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 19,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 135,
+   "accuracy": 0.9703703703703703,
+   "top3": 0.9777777777777777,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9686147186147186,
+   "macro_f1": 0.9801795577332321,
+   "weighted_f1": 0.981013446436625,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9047619047619048,
+     "f1": 0.95,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 19,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 135,
+   "accuracy": 0.9703703703703703,
+   "top3": 0.9777777777777777,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9686147186147186,
+   "macro_f1": 0.9801795577332321,
+   "weighted_f1": 0.981013446436625,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9047619047619048,
+     "f1": 0.95,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 19,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  }
+ },
+ "validation_clean_detected": {
+  "native": {
+   "n": 132,
+   "accuracy": 0.9772727272727273,
+   "top3": 1.0,
+   "macro_precision": 1.0,
+   "macro_recall": 0.9748803827751197,
+   "macro_f1": 0.9868647717484927,
+   "weighted_f1": 0.988127398011119,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.8947368421052632,
+     "f1": 0.9444444444444444,
+     "support": 19,
+     "confusion": {
+      "Canis latrans": 17,
+      "Vulpes vulpes": 1,
+      "Odocoileus virginianus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 20
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 132,
+   "accuracy": 1.0,
+   "top3": 1.0,
+   "macro_precision": 1.0,
+   "macro_recall": 1.0,
+   "macro_f1": 1.0,
+   "weighted_f1": 1.0,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 19,
+     "confusion": {
+      "Canis latrans": 19
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 22
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 20
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 132,
+   "accuracy": 0.9848484848484849,
+   "top3": 1.0,
+   "macro_precision": 0.9844877344877344,
+   "macro_recall": 0.9848484848484849,
+   "macro_f1": 0.9841224824208376,
+   "weighted_f1": 0.984668211979613,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 19,
+     "confusion": {
+      "Canis latrans": 19
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9090909090909091,
+     "f1": 0.9523809523809523,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 20,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9523809523809523,
+     "recall": 1.0,
+     "f1": 0.975609756097561,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 20
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 132,
+   "accuracy": 0.9924242424242424,
+   "top3": 1.0,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9924242424242425,
+   "macro_f1": 0.9925779317169718,
+   "weighted_f1": 0.9924167453855727,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 19,
+     "confusion": {
+      "Canis latrans": 19
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 20
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 132,
+   "accuracy": 0.9924242424242424,
+   "top3": 1.0,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9924242424242425,
+   "macro_f1": 0.9925779317169718,
+   "weighted_f1": 0.9924167453855727,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 19,
+     "confusion": {
+      "Canis latrans": 19
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 20
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 132,
+   "accuracy": 0.9924242424242424,
+   "top3": 1.0,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9924242424242425,
+   "macro_f1": 0.9925779317169718,
+   "weighted_f1": 0.9924167453855727,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 19,
+     "confusion": {
+      "Canis latrans": 19
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 20
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 132,
+   "accuracy": 0.9924242424242424,
+   "top3": 1.0,
+   "macro_precision": 0.9930555555555555,
+   "macro_recall": 0.9924242424242425,
+   "macro_f1": 0.9925779317169718,
+   "weighted_f1": 0.9924167453855727,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 27
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 19,
+     "confusion": {
+      "Canis latrans": 19
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 1.0,
+     "recall": 0.9545454545454546,
+     "f1": 0.9767441860465116,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 21,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 20
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9583333333333334,
+     "recall": 1.0,
+     "f1": 0.9787234042553191,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 23
+     }
+    }
+   }
+  }
+ },
+ "validation_degraded_all": {
+  "native": {
+   "n": 135,
+   "accuracy": 0.7481481481481481,
+   "top3": 0.8296296296296296,
+   "macro_precision": 0.9907407407407408,
+   "macro_recall": 0.7428512174888987,
+   "macro_f1": 0.8396322414638554,
+   "weighted_f1": 0.8436435751315975,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.8148148148148148,
+     "f1": 0.8979591836734694,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 22,
+      "": 1,
+      "miss": 2,
+      "Canis": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.42857142857142855,
+     "f1": 0.6,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 9,
+      "Vulpes vulpes": 3,
+      "": 3,
+      "miss": 3,
+      "Urocyon cinereoargenteus": 2,
+      "Odocoileus virginianus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9444444444444444,
+     "recall": 0.7727272727272727,
+     "f1": 0.85,
+     "support": 22,
+     "confusion": {
+      "": 2,
+      "Felis catus": 17,
+      "miss": 2,
+      "Capra aegagrus hircus": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.7619047619047619,
+     "f1": 0.8648648648648649,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 16,
+      "": 2,
+      "Odocoileus virginianus": 1,
+      "miss": 1,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 0.8695652173913043,
+     "f1": 0.9302325581395349,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 20,
+      "miss": 2,
+      "": 1
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 135,
+   "accuracy": 0.8444444444444444,
+   "top3": 0.8814814814814815,
+   "macro_precision": 0.9475128092519398,
+   "macro_recall": 0.8410868519564172,
+   "macro_f1": 0.8887085466032835,
+   "weighted_f1": 0.8905692557154546,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.96,
+     "recall": 0.8888888888888888,
+     "f1": 0.9230769230769231,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1,
+      "miss": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1,
+      "miss": 3
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8260869565217391,
+     "recall": 0.8636363636363636,
+     "f1": 0.8444444444444444,
+     "support": 22,
+     "confusion": {
+      "Felis catus": 19,
+      "miss": 2,
+      "Canis familiaris": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.7619047619047619,
+     "f1": 0.8648648648648649,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 3,
+      "Procyon lotor": 1,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9545454545454546,
+     "recall": 0.9130434782608695,
+     "f1": 0.9333333333333333,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 21,
+      "miss": 2
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 135,
+   "accuracy": 0.8296296296296296,
+   "top3": 0.8814814814814815,
+   "macro_precision": 0.9330532212885155,
+   "macro_recall": 0.8262960871656523,
+   "macro_f1": 0.8748494195862616,
+   "weighted_f1": 0.8750991568535427,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8571428571428571,
+     "recall": 0.8888888888888888,
+     "f1": 0.8727272727272727,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1,
+      "miss": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.8571428571428571,
+     "f1": 0.9230769230769231,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 18,
+      "miss": 3
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8,
+     "recall": 0.7272727272727273,
+     "f1": 0.7619047619047619,
+     "support": 22,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 16,
+      "Lynx rufus": 1,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9411764705882353,
+     "recall": 0.7619047619047619,
+     "f1": 0.8421052631578947,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 3,
+      "Canis familiaris": 1,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 0.9130434782608695,
+     "f1": 0.9545454545454546,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 21,
+      "miss": 2
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 135,
+   "accuracy": 0.837037037037037,
+   "top3": 0.8740740740740741,
+   "macro_precision": 0.941931216931217,
+   "macro_recall": 0.8338718447414099,
+   "macro_f1": 0.8830108488003227,
+   "weighted_f1": 0.8830692244727333,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8571428571428571,
+     "recall": 0.8888888888888888,
+     "f1": 0.8727272727272727,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1,
+      "miss": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 17,
+      "Lynx rufus": 1,
+      "miss": 3
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.85,
+     "recall": 0.7727272727272727,
+     "f1": 0.8095238095238095,
+     "support": 22,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 17,
+      "Canis familiaris": 1,
+      "Felis catus": 2,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 0.9130434782608695,
+     "f1": 0.9545454545454546,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 21,
+      "miss": 2
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 135,
+   "accuracy": 0.8222222222222222,
+   "top3": 0.8740740740740741,
+   "macro_precision": 0.9243719243719243,
+   "macro_recall": 0.8197624972987291,
+   "macro_f1": 0.8672753106715371,
+   "weighted_f1": 0.8678966999721717,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8846153846153846,
+     "recall": 0.8518518518518519,
+     "f1": 0.8679245283018868,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 23,
+      "Canis latrans": 1,
+      "Felis catus": 1,
+      "miss": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1,
+      "miss": 3
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.7727272727272727,
+     "recall": 0.7727272727272727,
+     "f1": 0.7727272727272727,
+     "support": 22,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.7619047619047619,
+     "f1": 0.8648648648648649,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 4,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 0.9130434782608695,
+     "f1": 0.9545454545454546,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 21,
+      "miss": 2
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 135,
+   "accuracy": 0.837037037037037,
+   "top3": 0.8740740740740741,
+   "macro_precision": 0.94446124890771,
+   "macro_recall": 0.8338718447414099,
+   "macro_f1": 0.8837041933961061,
+   "weighted_f1": 0.8831699608336322,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8275862068965517,
+     "recall": 0.8888888888888888,
+     "f1": 0.8571428571428571,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1,
+      "miss": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1,
+      "miss": 3
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8947368421052632,
+     "recall": 0.7727272727272727,
+     "f1": 0.8292682926829268,
+     "support": 22,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 17,
+      "Canis familiaris": 2,
+      "miss": 1,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 0.9130434782608695,
+     "f1": 0.9545454545454546,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 21,
+      "miss": 2
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 135,
+   "accuracy": 0.837037037037037,
+   "top3": 0.8814814814814815,
+   "macro_precision": 0.941931216931217,
+   "macro_recall": 0.8338718447414099,
+   "macro_f1": 0.8830108488003224,
+   "weighted_f1": 0.8830692244727332,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8571428571428571,
+     "recall": 0.8888888888888888,
+     "f1": 0.8727272727272727,
+     "support": 27,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1,
+      "miss": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1,
+      "miss": 3
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.85,
+     "recall": 0.7727272727272727,
+     "f1": 0.8095238095238095,
+     "support": 22,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 17,
+      "Canis familiaris": 1,
+      "Felis catus": 2,
+      "miss": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 0.9130434782608695,
+     "f1": 0.9545454545454546,
+     "support": 23,
+     "confusion": {
+      "Procyon lotor": 21,
+      "miss": 2
+     }
+    }
+   }
+  }
+ },
+ "validation_degraded_detected": {
+  "native": {
+   "n": 121,
+   "accuracy": 0.8347107438016529,
+   "top3": 0.9256198347107438,
+   "macro_precision": 0.9907407407407408,
+   "macro_recall": 0.8303968253968255,
+   "macro_f1": 0.8936787277540561,
+   "weighted_f1": 0.8972278910502541,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.88,
+     "f1": 0.9361702127659575,
+     "support": 25,
+     "confusion": {
+      "Canis familiaris": 22,
+      "": 1,
+      "Canis": 2
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666,
+     "support": 18,
+     "confusion": {
+      "Canis latrans": 9,
+      "Vulpes vulpes": 3,
+      "": 3,
+      "Urocyon cinereoargenteus": 2,
+      "Odocoileus virginianus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9444444444444444,
+     "recall": 0.85,
+     "f1": 0.8947368421052632,
+     "support": 20,
+     "confusion": {
+      "": 2,
+      "Felis catus": 17,
+      "Capra aegagrus hircus": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.8888888888888888,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 16,
+      "": 2,
+      "Odocoileus virginianus": 1,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 0.9523809523809523,
+     "f1": 0.975609756097561,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 20,
+      "": 1
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 121,
+   "accuracy": 0.9421487603305785,
+   "top3": 0.9834710743801653,
+   "macro_precision": 0.9475128092519398,
+   "macro_recall": 0.9424074074074075,
+   "macro_f1": 0.9420351913375168,
+   "weighted_f1": 0.9418497875157493,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.96,
+     "recall": 0.96,
+     "f1": 0.96,
+     "support": 25,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9444444444444444,
+     "f1": 0.9714285714285714,
+     "support": 18,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8260869565217391,
+     "recall": 0.95,
+     "f1": 0.8837209302325582,
+     "support": 20,
+     "confusion": {
+      "Felis catus": 19,
+      "Canis familiaris": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.8888888888888888,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 3,
+      "Procyon lotor": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 21
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 121,
+   "accuracy": 0.9256198347107438,
+   "top3": 0.9834710743801653,
+   "macro_precision": 0.9330532212885155,
+   "macro_recall": 0.9266666666666666,
+   "macro_f1": 0.9284208737038925,
+   "weighted_f1": 0.9251141052170213,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8571428571428571,
+     "recall": 0.96,
+     "f1": 0.9056603773584906,
+     "support": 25,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 18,
+     "confusion": {
+      "Canis latrans": 18
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8,
+     "recall": 0.8,
+     "f1": 0.8,
+     "support": 20,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 16,
+      "Lynx rufus": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9411764705882353,
+     "recall": 0.8,
+     "f1": 0.8648648648648649,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 3,
+      "Canis familiaris": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 21
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 121,
+   "accuracy": 0.9338842975206612,
+   "top3": 0.9752066115702479,
+   "macro_precision": 0.941931216931217,
+   "macro_recall": 0.9340740740740742,
+   "macro_f1": 0.9369709651487209,
+   "weighted_f1": 0.9340657897667918,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8571428571428571,
+     "recall": 0.96,
+     "f1": 0.9056603773584906,
+     "support": 25,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9444444444444444,
+     "f1": 0.9714285714285714,
+     "support": 18,
+     "confusion": {
+      "Canis latrans": 17,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.85,
+     "recall": 0.85,
+     "f1": 0.85,
+     "support": 20,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9444444444444444,
+     "recall": 0.85,
+     "f1": 0.8947368421052632,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 17,
+      "Canis familiaris": 1,
+      "Felis catus": 2
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 21
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 121,
+   "accuracy": 0.9173553719008265,
+   "top3": 0.9752066115702479,
+   "macro_precision": 0.9243719243719243,
+   "macro_recall": 0.9190740740740742,
+   "macro_f1": 0.9193744164332399,
+   "weighted_f1": 0.9176161924825025,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8846153846153846,
+     "recall": 0.92,
+     "f1": 0.9019607843137255,
+     "support": 25,
+     "confusion": {
+      "Canis familiaris": 23,
+      "Canis latrans": 1,
+      "Felis catus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9444444444444444,
+     "recall": 0.9444444444444444,
+     "f1": 0.9444444444444444,
+     "support": 18,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.7727272727272727,
+     "recall": 0.85,
+     "f1": 0.8095238095238095,
+     "support": 20,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.8888888888888888,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 4
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 21
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 121,
+   "accuracy": 0.9338842975206612,
+   "top3": 0.9752066115702479,
+   "macro_precision": 0.94446124890771,
+   "macro_recall": 0.9340740740740742,
+   "macro_f1": 0.9370766370766371,
+   "weighted_f1": 0.9341859341859342,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8275862068965517,
+     "recall": 0.96,
+     "f1": 0.8888888888888888,
+     "support": 25,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9444444444444444,
+     "f1": 0.9714285714285714,
+     "support": 18,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8947368421052632,
+     "recall": 0.85,
+     "f1": 0.8717948717948718,
+     "support": 20,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.85,
+     "f1": 0.918918918918919,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 17,
+      "Canis familiaris": 2,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 21
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 121,
+   "accuracy": 0.9338842975206612,
+   "top3": 0.9834710743801653,
+   "macro_precision": 0.941931216931217,
+   "macro_recall": 0.9340740740740742,
+   "macro_f1": 0.9362394065224254,
+   "weighted_f1": 0.934048659606121,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.8571428571428571,
+     "recall": 0.96,
+     "f1": 0.9056603773584906,
+     "support": 25,
+     "confusion": {
+      "Canis familiaris": 24,
+      "Felis catus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 1.0,
+     "recall": 0.9444444444444444,
+     "f1": 0.9714285714285714,
+     "support": 18,
+     "confusion": {
+      "Canis latrans": 17,
+      "Didelphis virginiana": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.85,
+     "recall": 0.85,
+     "f1": 0.85,
+     "support": 20,
+     "confusion": {
+      "Canis familiaris": 3,
+      "Felis catus": 17
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.85,
+     "f1": 0.918918918918919,
+     "support": 20,
+     "confusion": {
+      "Lynx rufus": 17,
+      "Canis familiaris": 1,
+      "Felis catus": 2
+     }
+    },
+    "Procyon lotor": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 21
+     }
+    }
+   }
+  }
+ },
+ "test_clean_all": {
+  "native": {
+   "n": 122,
+   "accuracy": 0.8688524590163934,
+   "top3": 0.9262295081967213,
+   "macro_precision": 0.9394318181818182,
+   "macro_recall": 0.8624222999222999,
+   "macro_f1": 0.8954188913744021,
+   "weighted_f1": 0.8962495823789728,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.84,
+     "recall": 0.875,
+     "f1": 0.8571428571428571,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 21,
+      "": 1,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7142857142857143,
+     "f1": 0.8108108108108109,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 1,
+      "Felis catus": 15,
+      "miss": 2,
+      "Canis latrans": 1,
+      "": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9523809523809523,
+     "f1": 0.9302325581395349,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.95,
+     "recall": 0.8636363636363636,
+     "f1": 0.9047619047619048,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Cervus elaphus": 1,
+      "miss": 1,
+      "": 1
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 122,
+   "accuracy": 0.8852459016393442,
+   "top3": 0.9590163934426229,
+   "macro_precision": 0.9197545610589088,
+   "macro_recall": 0.8779345654345655,
+   "macro_f1": 0.8949002508557614,
+   "weighted_f1": 0.8955011674330743,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8076923076923077,
+     "recall": 0.875,
+     "f1": 0.84,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 21,
+      "Felis catus": 1,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8888888888888888,
+     "recall": 0.7619047619047619,
+     "f1": 0.8205128205128205,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 2,
+      "Felis catus": 16,
+      "miss": 2,
+      "Canis latrans": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8695652173913043,
+     "recall": 0.9523809523809523,
+     "f1": 0.9090909090909091,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9523809523809523,
+     "recall": 0.9090909090909091,
+     "f1": 0.9302325581395349,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 20,
+      "miss": 1,
+      "Canis latrans": 1
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 122,
+   "accuracy": 0.8770491803278688,
+   "top3": 0.9590163934426229,
+   "macro_precision": 0.9150322671156005,
+   "macro_recall": 0.8693667443667444,
+   "macro_f1": 0.8855860176564394,
+   "weighted_f1": 0.8862320793808234,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8148148148148148,
+     "recall": 0.9166666666666666,
+     "f1": 0.8627450980392157,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7142857142857143,
+     "f1": 0.8108108108108109,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 3,
+      "Felis catus": 15,
+      "miss": 2,
+      "Canis latrans": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8333333333333334,
+     "recall": 0.9523809523809523,
+     "f1": 0.8888888888888888,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.95,
+     "recall": 0.8636363636363636,
+     "f1": 0.9047619047619048,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Canis latrans": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 122,
+   "accuracy": 0.8770491803278688,
+   "top3": 0.9590163934426229,
+   "macro_precision": 0.9128012265512266,
+   "macro_recall": 0.8693667443667444,
+   "macro_f1": 0.8847275909243265,
+   "weighted_f1": 0.8860389606441612,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.88,
+     "recall": 0.9166666666666666,
+     "f1": 0.8979591836734694,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7142857142857143,
+     "f1": 0.8108108108108109,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 3,
+      "Procyon lotor": 1,
+      "Felis catus": 15,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8,
+     "recall": 0.9523809523809523,
+     "f1": 0.8695652173913043,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8636363636363636,
+     "f1": 0.8837209302325582,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 122,
+   "accuracy": 0.8934426229508197,
+   "top3": 0.9590163934426229,
+   "macro_precision": 0.9266762649115591,
+   "macro_recall": 0.8848790098790099,
+   "macro_f1": 0.9012896889710258,
+   "weighted_f1": 0.9029104096746698,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8461538461538461,
+     "recall": 0.9166666666666666,
+     "f1": 0.88,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9411764705882353,
+     "recall": 0.7619047619047619,
+     "f1": 0.8421052631578947,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 16,
+      "Procyon lotor": 1,
+      "miss": 2,
+      "Canis latrans": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9523809523809523,
+     "f1": 0.9302325581395349,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9090909090909091,
+     "f1": 0.9090909090909091,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 20,
+      "miss": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 122,
+   "accuracy": 0.8688524590163934,
+   "top3": 0.9508196721311475,
+   "macro_precision": 0.906978576978577,
+   "macro_recall": 0.8614302364302363,
+   "macro_f1": 0.8761385208181425,
+   "weighted_f1": 0.8771682816820368,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.88,
+     "recall": 0.9166666666666666,
+     "f1": 0.8979591836734694,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9333333333333333,
+     "recall": 0.6666666666666666,
+     "f1": 0.7777777777777778,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 4,
+      "Procyon lotor": 1,
+      "Felis catus": 14,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.7692307692307693,
+     "recall": 0.9523809523809523,
+     "f1": 0.851063829787234,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8636363636363636,
+     "f1": 0.8837209302325582,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 122,
+   "accuracy": 0.860655737704918,
+   "top3": 0.9590163934426229,
+   "macro_precision": 0.9013969055635722,
+   "macro_recall": 0.8544857919857919,
+   "macro_f1": 0.8693569074635809,
+   "weighted_f1": 0.8695997502583057,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 21,
+      "Lynx rufus": 2,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9333333333333333,
+     "recall": 0.6666666666666666,
+     "f1": 0.7777777777777778,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 4,
+      "Procyon lotor": 1,
+      "Felis catus": 14,
+      "miss": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.7407407407407407,
+     "recall": 0.9523809523809523,
+     "f1": 0.8333333333333334,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8636363636363636,
+     "f1": 0.8837209302325582,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  }
+ },
+ "test_clean_detected": {
+  "native": {
+   "n": 119,
+   "accuracy": 0.8907563025210085,
+   "top3": 0.9495798319327731,
+   "macro_precision": 0.9394318181818182,
+   "macro_recall": 0.8818078850973589,
+   "macro_f1": 0.9068187930182061,
+   "weighted_f1": 0.9089057902378687,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.84,
+     "recall": 0.875,
+     "f1": 0.8571428571428571,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 21,
+      "": 1,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7894736842105263,
+     "f1": 0.8571428571428571,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 1,
+      "Felis catus": 15,
+      "Canis latrans": 1,
+      "": 2
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9523809523809523,
+     "f1": 0.9302325581395349,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.95,
+     "recall": 0.9047619047619048,
+     "f1": 0.926829268292683,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Cervus elaphus": 1,
+      "": 1
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 119,
+   "accuracy": 0.907563025210084,
+   "top3": 0.9831932773109243,
+   "macro_precision": 0.9197545610589088,
+   "macro_recall": 0.8985163228584282,
+   "macro_f1": 0.9059836572880052,
+   "weighted_f1": 0.9074595743649452,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8076923076923077,
+     "recall": 0.875,
+     "f1": 0.84,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 21,
+      "Felis catus": 1,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8888888888888888,
+     "recall": 0.8421052631578947,
+     "f1": 0.8648648648648649,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 2,
+      "Felis catus": 16,
+      "Canis latrans": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8695652173913043,
+     "recall": 0.9523809523809523,
+     "f1": 0.9090909090909091,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9523809523809523,
+     "recall": 0.9523809523809523,
+     "f1": 0.9523809523809523,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 20,
+      "Canis latrans": 1
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 119,
+   "accuracy": 0.8991596638655462,
+   "top3": 0.9831932773109243,
+   "macro_precision": 0.9150322671156005,
+   "macro_recall": 0.8887523295418034,
+   "macro_f1": 0.8969859193002434,
+   "weighted_f1": 0.8986357451473292,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8148148148148148,
+     "recall": 0.9166666666666666,
+     "f1": 0.8627450980392157,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7894736842105263,
+     "f1": 0.8571428571428571,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 3,
+      "Felis catus": 15,
+      "Canis latrans": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8333333333333334,
+     "recall": 0.9523809523809523,
+     "f1": 0.8888888888888888,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.95,
+     "recall": 0.9047619047619048,
+     "f1": 0.926829268292683,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Canis latrans": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 119,
+   "accuracy": 0.8991596638655462,
+   "top3": 0.9831932773109243,
+   "macro_precision": 0.9128012265512266,
+   "macro_recall": 0.8887523295418034,
+   "macro_f1": 0.8959564277345587,
+   "weighted_f1": 0.8984334453122574,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.88,
+     "recall": 0.9166666666666666,
+     "f1": 0.8979591836734694,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7894736842105263,
+     "f1": 0.8571428571428571,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 3,
+      "Procyon lotor": 1,
+      "Felis catus": 15
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8,
+     "recall": 0.9523809523809523,
+     "f1": 0.8695652173913043,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.9047619047619048,
+     "f1": 0.9047619047619048,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 119,
+   "accuracy": 0.9159663865546218,
+   "top3": 0.9831932773109243,
+   "macro_precision": 0.9266762649115591,
+   "macro_recall": 0.9054607673028726,
+   "macro_f1": 0.9126105681009625,
+   "weighted_f1": 0.9150809417127147,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8461538461538461,
+     "recall": 0.9166666666666666,
+     "f1": 0.88,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9411764705882353,
+     "recall": 0.8421052631578947,
+     "f1": 0.8888888888888888,
+     "support": 19,
+     "confusion": {
+      "Felis catus": 16,
+      "Procyon lotor": 1,
+      "Canis latrans": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9523809523809523,
+     "f1": 0.9302325581395349,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9523809523809523,
+     "f1": 0.9302325581395349,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 20,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 119,
+   "accuracy": 0.8907563025210085,
+   "top3": 0.9747899159663865,
+   "macro_precision": 0.906978576978577,
+   "macro_recall": 0.8799803997172418,
+   "macro_f1": 0.8872706222375218,
+   "weighted_f1": 0.8898016419351957,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.88,
+     "recall": 0.9166666666666666,
+     "f1": 0.8979591836734694,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 22,
+      "Procyon lotor": 1,
+      "Lynx rufus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9333333333333333,
+     "recall": 0.7368421052631579,
+     "f1": 0.8235294117647058,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 4,
+      "Procyon lotor": 1,
+      "Felis catus": 14
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.7692307692307693,
+     "recall": 0.9523809523809523,
+     "f1": 0.851063829787234,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.9047619047619048,
+     "f1": 0.9047619047619048,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 119,
+   "accuracy": 0.8823529411764706,
+   "top3": 0.9831932773109243,
+   "macro_precision": 0.9013969055635722,
+   "macro_recall": 0.8730359552727974,
+   "macro_f1": 0.88048900888296,
+   "weighted_f1": 0.8820423071982614,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "Canis familiaris": 10,
+      "Canis latrans": 3
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 21,
+      "Lynx rufus": 2,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9545454545454546,
+     "recall": 1.0,
+     "f1": 0.9767441860465116,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 21
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9333333333333333,
+     "recall": 0.7368421052631579,
+     "f1": 0.8235294117647058,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 4,
+      "Procyon lotor": 1,
+      "Felis catus": 14
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.7407407407407407,
+     "recall": 0.9523809523809523,
+     "f1": 0.8333333333333334,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 20,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.9047619047619048,
+     "f1": 0.9047619047619048,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  }
+ },
+ "test_degraded_all": {
+  "native": {
+   "n": 122,
+   "accuracy": 0.7295081967213115,
+   "top3": 0.7950819672131147,
+   "macro_precision": 0.9546296296296296,
+   "macro_recall": 0.7226939726939726,
+   "macro_f1": 0.8180878289237423,
+   "weighted_f1": 0.82110085688221,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.6153846153846154,
+     "f1": 0.7619047619047619,
+     "support": 13,
+     "confusion": {
+      "miss": 1,
+      "Canis latrans": 2,
+      "Canis familiaris": 8,
+      "": 1,
+      "Capra aegagrus hircus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8888888888888888,
+     "recall": 0.6666666666666666,
+     "f1": 0.7619047619047619,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 16,
+      "": 3,
+      "Procyon lotor": 1,
+      "Canis aureus": 1,
+      "miss": 2,
+      "Cuon alpinus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8888888888888888,
+     "recall": 0.7619047619047619,
+     "f1": 0.8205128205128205,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 16,
+      "miss": 5
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.6190476190476191,
+     "f1": 0.7647058823529411,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 13,
+      "Puma concolor": 1,
+      "Odocoileus virginianus": 1,
+      "Felis catus": 2,
+      "miss": 2,
+      "Odocoileus hemionus": 1,
+      "": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.95,
+     "recall": 0.8636363636363636,
+     "f1": 0.9047619047619048,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "": 2
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 122,
+   "accuracy": 0.7786885245901639,
+   "top3": 0.860655737704918,
+   "macro_precision": 0.8962301587301588,
+   "macro_recall": 0.7718600843600844,
+   "macro_f1": 0.8262517242032441,
+   "weighted_f1": 0.8291154118240238,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.9,
+     "recall": 0.6923076923076923,
+     "f1": 0.782608695652174,
+     "support": 13,
+     "confusion": {
+      "miss": 1,
+      "Canis latrans": 3,
+      "Canis familiaris": 9
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.7916666666666666,
+     "recall": 0.7916666666666666,
+     "f1": 0.7916666666666666,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 19,
+      "Canis familiaris": 1,
+      "Lynx rufus": 1,
+      "Procyon lotor": 1,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 0.8095238095238095,
+     "f1": 0.8947368421052632,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8,
+     "recall": 0.7619047619047619,
+     "f1": 0.7804878048780488,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 16,
+      "miss": 5
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9333333333333333,
+     "recall": 0.6666666666666666,
+     "f1": 0.7777777777777778,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 14,
+      "Felis catus": 4,
+      "miss": 2,
+      "Canis latrans": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9523809523809523,
+     "recall": 0.9090909090909091,
+     "f1": 0.9302325581395349,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 20,
+      "miss": 1,
+      "Canis latrans": 1
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 122,
+   "accuracy": 0.7868852459016393,
+   "top3": 0.8688524590163934,
+   "macro_precision": 0.9102095516569201,
+   "macro_recall": 0.7854020979020979,
+   "macro_f1": 0.8420168628943814,
+   "weighted_f1": 0.8392676374266346,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "miss": 1,
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.7916666666666666,
+     "recall": 0.7916666666666666,
+     "f1": 0.7916666666666666,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 19,
+      "Lynx rufus": 2,
+      "Procyon lotor": 1,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8888888888888888,
+     "recall": 0.7619047619047619,
+     "f1": 0.8205128205128205,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 16,
+      "miss": 5
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8888888888888888,
+     "recall": 0.7619047619047619,
+     "f1": 0.8205128205128205,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 2,
+      "miss": 2,
+      "Canis latrans": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9473684210526315,
+     "recall": 0.8181818181818182,
+     "f1": 0.8780487804878049,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 18,
+      "Canis latrans": 2,
+      "miss": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 122,
+   "accuracy": 0.8114754098360656,
+   "top3": 0.860655737704918,
+   "macro_precision": 0.9313364367543935,
+   "macro_recall": 0.8078588078588079,
+   "macro_f1": 0.864019986836761,
+   "weighted_f1": 0.863954206432032,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "miss": 1,
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9090909090909091,
+     "recall": 0.8333333333333334,
+     "f1": 0.8695652173913043,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 20,
+      "Felis catus": 1,
+      "Procyon lotor": 1,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8823529411764706,
+     "recall": 0.7142857142857143,
+     "f1": 0.7894736842105263,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1,
+      "miss": 5
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9473684210526315,
+     "recall": 0.8571428571428571,
+     "f1": 0.9,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 18,
+      "miss": 2,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8636363636363636,
+     "f1": 0.8837209302325582,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 122,
+   "accuracy": 0.7950819672131147,
+   "top3": 0.860655737704918,
+   "macro_precision": 0.9193121693121693,
+   "macro_recall": 0.791985791985792,
+   "macro_f1": 0.848751664474617,
+   "weighted_f1": 0.8472943353680644,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "miss": 1,
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8333333333333334,
+     "recall": 0.8333333333333334,
+     "f1": 0.8333333333333334,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 20,
+      "Felis catus": 1,
+      "Procyon lotor": 1,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8333333333333334,
+     "recall": 0.7142857142857143,
+     "f1": 0.7692307692307693,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1,
+      "miss": 5
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.7619047619047619,
+     "f1": 0.8648648648648649,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 2,
+      "miss": 2,
+      "Canis latrans": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8636363636363636,
+     "f1": 0.8837209302325582,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Canis latrans": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 122,
+   "accuracy": 0.8114754098360656,
+   "top3": 0.860655737704918,
+   "macro_precision": 0.9326328763828765,
+   "macro_recall": 0.8078588078588079,
+   "macro_f1": 0.8639176380181092,
+   "weighted_f1": 0.8638485019144081,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "miss": 1,
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9090909090909091,
+     "recall": 0.8333333333333334,
+     "f1": 0.8695652173913043,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 20,
+      "Lynx rufus": 1,
+      "Procyon lotor": 1,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7142857142857143,
+     "f1": 0.8108108108108109,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1,
+      "miss": 5
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9,
+     "recall": 0.8571428571428571,
+     "f1": 0.8780487804878049,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 18,
+      "miss": 2,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8636363636363636,
+     "f1": 0.8837209302325582,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 122,
+   "accuracy": 0.8114754098360656,
+   "top3": 0.860655737704918,
+   "macro_precision": 0.9326328763828765,
+   "macro_recall": 0.8078588078588079,
+   "macro_f1": 0.8639176380181092,
+   "weighted_f1": 0.8638485019144081,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.7692307692307693,
+     "f1": 0.8695652173913043,
+     "support": 13,
+     "confusion": {
+      "miss": 1,
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9090909090909091,
+     "recall": 0.8333333333333334,
+     "f1": 0.8695652173913043,
+     "support": 24,
+     "confusion": {
+      "Canis latrans": 20,
+      "Lynx rufus": 1,
+      "Procyon lotor": 1,
+      "miss": 2
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 0.8095238095238095,
+     "f1": 0.8717948717948718,
+     "support": 21,
+     "confusion": {
+      "Didelphis virginiana": 17,
+      "miss": 4
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.7142857142857143,
+     "f1": 0.8108108108108109,
+     "support": 21,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1,
+      "miss": 5
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9,
+     "recall": 0.8571428571428571,
+     "f1": 0.8780487804878049,
+     "support": 21,
+     "confusion": {
+      "Lynx rufus": 18,
+      "miss": 2,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8636363636363636,
+     "f1": 0.8837209302325582,
+     "support": 22,
+     "confusion": {
+      "Procyon lotor": 19,
+      "miss": 1,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  }
+ },
+ "test_degraded_detected": {
+  "native": {
+   "n": 107,
+   "accuracy": 0.8317757009345794,
+   "top3": 0.9065420560747663,
+   "macro_precision": 0.9546296296296296,
+   "macro_recall": 0.8304853041695148,
+   "macro_f1": 0.8800842898134863,
+   "weighted_f1": 0.8799975529304497,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.6666666666666666,
+     "f1": 0.8,
+     "support": 12,
+     "confusion": {
+      "Canis latrans": 2,
+      "Canis familiaris": 8,
+      "": 1,
+      "Capra aegagrus hircus": 1
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8888888888888888,
+     "recall": 0.7272727272727273,
+     "f1": 0.8,
+     "support": 22,
+     "confusion": {
+      "Canis latrans": 16,
+      "": 3,
+      "Procyon lotor": 1,
+      "Canis aureus": 1,
+      "Cuon alpinus": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8888888888888888,
+     "recall": 1.0,
+     "f1": 0.9411764705882353,
+     "support": 16,
+     "confusion": {
+      "Felis catus": 16
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.6842105263157895,
+     "f1": 0.8125,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 13,
+      "Puma concolor": 1,
+      "Odocoileus virginianus": 1,
+      "Felis catus": 2,
+      "Odocoileus hemionus": 1,
+      "": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.95,
+     "recall": 0.9047619047619048,
+     "f1": 0.926829268292683,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "": 2
+     }
+    }
+   }
+  },
+  "restricted": {
+   "n": 107,
+   "accuracy": 0.8878504672897196,
+   "top3": 0.9813084112149533,
+   "macro_precision": 0.8962301587301588,
+   "macro_recall": 0.8838099035467457,
+   "macro_f1": 0.8848446712896841,
+   "weighted_f1": 0.8865549150225394,
+   "species": {
+    "Canis familiaris": {
+     "precision": 0.9,
+     "recall": 0.75,
+     "f1": 0.8181818181818182,
+     "support": 12,
+     "confusion": {
+      "Canis latrans": 3,
+      "Canis familiaris": 9
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.7916666666666666,
+     "recall": 0.8636363636363636,
+     "f1": 0.8260869565217391,
+     "support": 22,
+     "confusion": {
+      "Canis latrans": 19,
+      "Canis familiaris": 1,
+      "Lynx rufus": 1,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8,
+     "recall": 1.0,
+     "f1": 0.8888888888888888,
+     "support": 16,
+     "confusion": {
+      "Felis catus": 16
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9333333333333333,
+     "recall": 0.7368421052631579,
+     "f1": 0.8235294117647058,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 14,
+      "Felis catus": 4,
+      "Canis latrans": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9523809523809523,
+     "recall": 0.9523809523809523,
+     "f1": 0.9523809523809523,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 20,
+      "Canis latrans": 1
+     }
+    }
+   }
+  },
+  "nearest": {
+   "n": 107,
+   "accuracy": 0.897196261682243,
+   "top3": 0.9906542056074766,
+   "macro_precision": 0.9102095516569201,
+   "macro_recall": 0.8993696362117415,
+   "macro_f1": 0.9021079620823866,
+   "weighted_f1": 0.897089211483169,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.8333333333333334,
+     "f1": 0.9090909090909091,
+     "support": 12,
+     "confusion": {
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.7916666666666666,
+     "recall": 0.8636363636363636,
+     "f1": 0.8260869565217391,
+     "support": 22,
+     "confusion": {
+      "Canis latrans": 19,
+      "Lynx rufus": 2,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8888888888888888,
+     "recall": 1.0,
+     "f1": 0.9411764705882353,
+     "support": 16,
+     "confusion": {
+      "Felis catus": 16
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.8888888888888888,
+     "recall": 0.8421052631578947,
+     "f1": 0.8648648648648649,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 2,
+      "Canis latrans": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9473684210526315,
+     "recall": 0.8571428571428571,
+     "f1": 0.9,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 18,
+      "Canis latrans": 2,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression": {
+   "n": 107,
+   "accuracy": 0.9252336448598131,
+   "top3": 0.9813084112149533,
+   "macro_precision": 0.9313364367543935,
+   "macro_recall": 0.9220090947064632,
+   "macro_f1": 0.9251386040859725,
+   "weighted_f1": 0.924942347372254,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.8333333333333334,
+     "f1": 0.9090909090909091,
+     "support": 12,
+     "confusion": {
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9090909090909091,
+     "f1": 0.9090909090909091,
+     "support": 22,
+     "confusion": {
+      "Canis latrans": 20,
+      "Felis catus": 1,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8823529411764706,
+     "recall": 0.9375,
+     "f1": 0.9090909090909091,
+     "support": 16,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9473684210526315,
+     "recall": 0.9473684210526315,
+     "f1": 0.9473684210526315,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 18,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.9047619047619048,
+     "f1": 0.9047619047619048,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp": {
+   "n": 107,
+   "accuracy": 0.9065420560747663,
+   "top3": 0.9813084112149533,
+   "macro_precision": 0.9193121693121693,
+   "macro_recall": 0.9044652350573403,
+   "macro_f1": 0.9085808763558125,
+   "weighted_f1": 0.906942869497546,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.8333333333333334,
+     "f1": 0.9090909090909091,
+     "support": 12,
+     "confusion": {
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.8333333333333334,
+     "recall": 0.9090909090909091,
+     "f1": 0.8695652173913043,
+     "support": 22,
+     "confusion": {
+      "Canis latrans": 20,
+      "Felis catus": 1,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.8333333333333334,
+     "recall": 0.9375,
+     "f1": 0.8823529411764706,
+     "support": 16,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 1.0,
+     "recall": 0.8421052631578947,
+     "f1": 0.9142857142857143,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 16,
+      "Felis catus": 2,
+      "Canis latrans": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.9047619047619048,
+     "f1": 0.9047619047619048,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Canis latrans": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "logistic_regression_aug": {
+   "n": 107,
+   "accuracy": 0.9252336448598131,
+   "top3": 0.9813084112149533,
+   "macro_precision": 0.9326328763828765,
+   "macro_recall": 0.9220090947064632,
+   "macro_f1": 0.9258248695748695,
+   "weighted_f1": 0.9248769921667118,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.8333333333333334,
+     "f1": 0.9090909090909091,
+     "support": 12,
+     "confusion": {
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9090909090909091,
+     "f1": 0.9090909090909091,
+     "support": 22,
+     "confusion": {
+      "Canis latrans": 20,
+      "Lynx rufus": 1,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.9375,
+     "f1": 0.9375,
+     "support": 16,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9,
+     "recall": 0.9473684210526315,
+     "f1": 0.9230769230769231,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 18,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.9047619047619048,
+     "f1": 0.9047619047619048,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  },
+  "mlp_aug": {
+   "n": 107,
+   "accuracy": 0.9252336448598131,
+   "top3": 0.9813084112149533,
+   "macro_precision": 0.9326328763828765,
+   "macro_recall": 0.9220090947064632,
+   "macro_f1": 0.9258248695748695,
+   "weighted_f1": 0.9248769921667118,
+   "species": {
+    "Canis familiaris": {
+     "precision": 1.0,
+     "recall": 0.8333333333333334,
+     "f1": 0.9090909090909091,
+     "support": 12,
+     "confusion": {
+      "Canis latrans": 2,
+      "Canis familiaris": 10
+     }
+    },
+    "Canis latrans": {
+     "precision": 0.9090909090909091,
+     "recall": 0.9090909090909091,
+     "f1": 0.9090909090909091,
+     "support": 22,
+     "confusion": {
+      "Canis latrans": 20,
+      "Lynx rufus": 1,
+      "Procyon lotor": 1
+     }
+    },
+    "Didelphis virginiana": {
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714,
+     "support": 17,
+     "confusion": {
+      "Didelphis virginiana": 17
+     }
+    },
+    "Felis catus": {
+     "precision": 0.9375,
+     "recall": 0.9375,
+     "f1": 0.9375,
+     "support": 16,
+     "confusion": {
+      "Felis catus": 15,
+      "Procyon lotor": 1
+     }
+    },
+    "Lynx rufus": {
+     "precision": 0.9,
+     "recall": 0.9473684210526315,
+     "f1": 0.9230769230769231,
+     "support": 19,
+     "confusion": {
+      "Lynx rufus": 18,
+      "Felis catus": 1
+     }
+    },
+    "Procyon lotor": {
+     "precision": 0.9047619047619048,
+     "recall": 0.9047619047619048,
+     "f1": 0.9047619047619048,
+     "support": 21,
+     "confusion": {
+      "Procyon lotor": 19,
+      "Lynx rufus": 1,
+      "Didelphis virginiana": 1
+     }
+    }
+   }
+  }
+ },
+ "empty": {
+  "validation": {
+   "clear": 49,
+   "false_detection": 6
+  },
+  "test": {
+   "clear": 54,
+   "false_detection": 1
+  }
+ }
+}

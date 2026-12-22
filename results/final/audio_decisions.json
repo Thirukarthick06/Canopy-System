@@ -1,0 +1,3092 @@
+[
+ {
+  "id": "audio-137700087",
+  "crop": 0,
+  "status": "known",
+  "truth": "Pterophylla camellifolia",
+  "state": "known",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.7544308697045075,
+  "threshold": 0.5210663080215454,
+  "quality": 0.8899114047989868,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1202,
+  "factors": {
+   "distance": 0.1202,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-277890585",
+  "crop": 0,
+  "status": "known",
+  "truth": "Anaxyrus americanus",
+  "state": "known",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.723481740142172,
+  "threshold": 0.5659682750701904,
+  "quality": 0.9380481667269042,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1427,
+  "factors": {
+   "distance": 0.1427,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-58209632",
+  "crop": 0,
+  "status": "known",
+  "truth": "Vulpes vulpes",
+  "state": "uncertain",
+  "closest": "Vulpes vulpes",
+  "similarity": 0.5152077435296174,
+  "threshold": 0.4632762372493744,
+  "quality": 0.8592438282450278,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": "Anthochaera carunculata",
+  "priority": 0.42910000000000004,
+  "factors": {
+   "distance": 0.2291,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-293275189",
+  "crop": 0,
+  "status": "known",
+  "truth": "Zenaida macroura",
+  "state": "known",
+  "closest": "Zenaida macroura",
+  "similarity": 0.6198635294419867,
+  "threshold": 0.509453296661377,
+  "quality": 0.9212142576732889,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1926,
+  "factors": {
+   "distance": 0.1926,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-159963637",
+  "crop": 0,
+  "status": "known",
+  "truth": "Anaxyrus americanus",
+  "state": "known",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.7806228639346623,
+  "threshold": 0.5659682750701904,
+  "quality": 0.9441988384352481,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1139,
+  "factors": {
+   "distance": 0.1139,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-406530874",
+  "crop": 0,
+  "status": "known",
+  "truth": "Bubo virginianus",
+  "state": "known",
+  "closest": "Bubo virginianus",
+  "similarity": 0.478988292439375,
+  "threshold": 0.4406181275844574,
+  "quality": 0.9017936542021531,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2584,
+  "factors": {
+   "distance": 0.2584,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-281904042",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cyanocitta cristata",
+  "state": "known",
+  "closest": "Cyanocitta cristata",
+  "similarity": 0.5389424762756526,
+  "threshold": 0.4978703558444977,
+  "quality": 0.9570021397059375,
+  "reasons": [],
+  "external": "Dryobates pubescens",
+  "priority": 0.2427,
+  "factors": {
+   "distance": 0.2427,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-137096836",
+  "crop": 0,
+  "status": "known",
+  "truth": "Sciurus carolinensis",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.5260782095545328,
+  "threshold": 0.4572492241859436,
+  "quality": 0.877569087611528,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2287,
+  "factors": {
+   "distance": 0.2287,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-312687128",
+  "crop": 0,
+  "status": "known",
+  "truth": "Bubo virginianus",
+  "state": "unfamiliar",
+  "closest": "Bubo virginianus",
+  "similarity": 0.4175035061733214,
+  "threshold": 0.4406181275844574,
+  "quality": 0.7860429692999695,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.5018,
+  "factors": {
+   "distance": 0.2518,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.21399134397506714,
+   -0.1295219510793686
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-104975967",
+  "crop": 0,
+  "status": "known",
+  "truth": "Sciurus carolinensis",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.5474916409229307,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9204748376168251,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2291,
+  "factors": {
+   "distance": 0.2291,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-118236414",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lithobates catesbeianus",
+  "state": "known",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.5447818234420003,
+  "threshold": 0.4816564917564392,
+  "quality": 0.9279545355083141,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2323,
+  "factors": {
+   "distance": 0.2323,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-252334939",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.546513905773108,
+  "threshold": 0.444174200296402,
+  "quality": 0.6973749562008568,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1739,
+  "factors": {
+   "distance": 0.1739,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-331993288",
+  "crop": 0,
+  "status": "known",
+  "truth": "Vulpes vulpes",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.5967166496836753,
+  "threshold": 0.444174200296402,
+  "quality": 0.9392665367713765,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2083,
+  "factors": {
+   "distance": 0.2083,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-403656323",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cyanocitta cristata",
+  "state": "unfamiliar",
+  "closest": "Cyanocitta cristata",
+  "similarity": 0.482511317952955,
+  "threshold": 0.4978703558444977,
+  "quality": 0.8197601809471644,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6833,
+  "factors": {
+   "distance": 0.2333,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.09441766887903214,
+   -0.055022213608026505
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-130729584",
+  "crop": 0,
+  "status": "known",
+  "truth": "Pterophylla camellifolia",
+  "state": "known",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.8030748897462567,
+  "threshold": 0.5210663080215454,
+  "quality": 0.9002050921579837,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0975,
+  "factors": {
+   "distance": 0.0975,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-340180707",
+  "crop": 0,
+  "status": "known",
+  "truth": "Zenaida macroura",
+  "state": "uncertain",
+  "closest": "Turdus migratorius",
+  "similarity": 0.5546763627751217,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9116638254051093,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": "Poecile atricapillus",
+  "priority": 0.4233,
+  "factors": {
+   "distance": 0.2233,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-108692760",
+  "crop": 0,
+  "status": "known",
+  "truth": "Tamiasciurus hudsonicus",
+  "state": "unfamiliar",
+  "closest": "Tamiasciurus hudsonicus",
+  "similarity": 0.3382822439033389,
+  "threshold": 0.4245451092720032,
+  "quality": 0.8905431226808856,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Capreolus capreolus",
+  "priority": 0.9741,
+  "factors": {
+   "distance": 0.3241,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.13015425205230713,
+   -0.060973234474658966
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-2962793",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lithobates catesbeianus",
+  "state": "known",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.6716925692895208,
+  "threshold": 0.4816564917564392,
+  "quality": 0.9616962539302685,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1737,
+  "factors": {
+   "distance": 0.1737,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-350593121",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cardinalis cardinalis",
+  "state": "known",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.6131056778480678,
+  "threshold": 0.5336339473724365,
+  "quality": 0.9252496163058425,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1969,
+  "factors": {
+   "distance": 0.1969,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-385230269",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cardinalis cardinalis",
+  "state": "unfamiliar",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.5029958695508283,
+  "threshold": 0.5336339473724365,
+  "quality": 0.9561841189239725,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Sitta carolinensis",
+  "priority": 0.7114,
+  "factors": {
+   "distance": 0.2614,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.11823369562625885,
+   0.018163904547691345
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-378622521",
+  "crop": 0,
+  "status": "known",
+  "truth": "Corvus brachyrhynchos",
+  "state": "unfamiliar",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.4711553359406077,
+  "threshold": 0.5336339473724365,
+  "quality": 0.8869012228949533,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.9079999999999999,
+  "factors": {
+   "distance": 0.258,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.058251116424798965,
+   -0.11445698887109756
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-355850096",
+  "crop": 0,
+  "status": "known",
+  "truth": "Turdus migratorius",
+  "state": "known",
+  "closest": "Turdus migratorius",
+  "similarity": 0.6285669706685872,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9363267280002701,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1913,
+  "factors": {
+   "distance": 0.1913,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-402322386",
+  "crop": 0,
+  "status": "known",
+  "truth": "Corvus brachyrhynchos",
+  "state": "known",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.7107556706701323,
+  "threshold": 0.5257723927497864,
+  "quality": 0.8698560532241981,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1384,
+  "factors": {
+   "distance": 0.1384,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-405751258",
+  "crop": 0,
+  "status": "known",
+  "truth": "Strix varia",
+  "state": "known",
+  "closest": "Strix varia",
+  "similarity": 0.7357131868875315,
+  "threshold": 0.41160064935684204,
+  "quality": 0.9552156804998372,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1388,
+  "factors": {
+   "distance": 0.1388,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-203113580",
+  "crop": 0,
+  "status": "known",
+  "truth": "Vulpes vulpes",
+  "state": "known",
+  "closest": "Vulpes vulpes",
+  "similarity": 0.7257912744544363,
+  "threshold": 0.4632762372493744,
+  "quality": 0.8495865272287215,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1281,
+  "factors": {
+   "distance": 0.1281,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-371803260",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cardinalis cardinalis",
+  "state": "unfamiliar",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.497219550599147,
+  "threshold": 0.5336339473724365,
+  "quality": 0.8551009279157175,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.4865,
+  "factors": {
+   "distance": 0.2365,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.03673044964671135,
+   -0.14445655047893524
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-375957213",
+  "crop": 0,
+  "status": "known",
+  "truth": "Strix varia",
+  "state": "unfamiliar",
+  "closest": "Strix varia",
+  "similarity": 0.40114369968495833,
+  "threshold": 0.41160064935684204,
+  "quality": 0.8858076524292169,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7418,
+  "factors": {
+   "distance": 0.2918,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.19935612380504608,
+   -0.09050178527832031
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-350304627",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cyanocitta cristata",
+  "state": "unfamiliar",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.36585703017818755,
+  "threshold": 0.4816564917564392,
+  "quality": 0.8652825983960813,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Hyla versicolor",
+  "priority": 0.5518000000000001,
+  "factors": {
+   "distance": 0.3018,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.19901634752750397,
+   -0.014294382184743881
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-255726772",
+  "crop": 0,
+  "status": "known",
+  "truth": "Bubo virginianus",
+  "state": "unfamiliar",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.4167345856786714,
+  "threshold": 0.5257723927497864,
+  "quality": 0.9347726313046468,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Corvus corax",
+  "priority": 0.7499,
+  "factors": {
+   "distance": 0.2999,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.21179430186748505,
+   0.013884464278817177
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-50614985",
+  "crop": 0,
+  "status": "known",
+  "truth": "Anaxyrus americanus",
+  "state": "known",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.7994735426265968,
+  "threshold": 0.5659682750701904,
+  "quality": 0.933083937848973,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1029,
+  "factors": {
+   "distance": 0.1029,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-316712209",
+  "crop": 0,
+  "status": "known",
+  "truth": "Tamiasciurus hudsonicus",
+  "state": "unfamiliar",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.3992555945039957,
+  "threshold": 0.5336339473724365,
+  "quality": 0.9567365047248492,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Gryllus pennsylvanicus",
+  "priority": 0.9661,
+  "factors": {
+   "distance": 0.3161,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.09110984206199646,
+   -0.05370718240737915
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-304053762",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "uncertain",
+  "closest": "Canis latrans",
+  "similarity": 0.45251689301201126,
+  "threshold": 0.444174200296402,
+  "quality": 0.8083440270779234,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.4434,
+  "factors": {
+   "distance": 0.2434,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-209861063",
+  "crop": 0,
+  "status": "known",
+  "truth": "Vulpes vulpes",
+  "state": "known",
+  "closest": "Bubo virginianus",
+  "similarity": 0.6119226760065313,
+  "threshold": 0.4406181275844574,
+  "quality": 0.962814764279503,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2055,
+  "factors": {
+   "distance": 0.2055,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-251564878",
+  "crop": 0,
+  "status": "known",
+  "truth": "Sciurus carolinensis",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.460122934604129,
+  "threshold": 0.4572492241859436,
+  "quality": 0.8743839981586146,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2596,
+  "factors": {
+   "distance": 0.2596,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-353130577",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cardinalis cardinalis",
+  "state": "known",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.6700473229007559,
+  "threshold": 0.5336339473724365,
+  "quality": 0.9143944470773161,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1659,
+  "factors": {
+   "distance": 0.1659,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-13950134",
+  "crop": 0,
+  "status": "known",
+  "truth": "Tamiasciurus hudsonicus",
+  "state": "known",
+  "closest": "Tamiasciurus hudsonicus",
+  "similarity": 0.6108172740707524,
+  "threshold": 0.4245451092720032,
+  "quality": 0.7297862822493776,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1562,
+  "factors": {
+   "distance": 0.1562,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-252403571",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7132894146023052,
+  "threshold": 0.444174200296402,
+  "quality": 0.8385603650741161,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1322,
+  "factors": {
+   "distance": 0.1322,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-314916461",
+  "crop": 0,
+  "status": "known",
+  "truth": "Bubo virginianus",
+  "state": "known",
+  "closest": "Bubo virginianus",
+  "similarity": 0.44965271911243276,
+  "threshold": 0.4406181275844574,
+  "quality": 0.8689986044354683,
+  "reasons": [],
+  "external": null,
+  "priority": 0.263,
+  "factors": {
+   "distance": 0.263,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-333795451",
+  "crop": 0,
+  "status": "known",
+  "truth": "Vulpes vulpes",
+  "state": "known",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.6713650411369754,
+  "threshold": 0.5336339473724365,
+  "quality": 0.9606107954198262,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1736,
+  "factors": {
+   "distance": 0.1736,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-247669801",
+  "crop": 0,
+  "status": "known",
+  "truth": "Sciurus carolinensis",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.6400562972370841,
+  "threshold": 0.4572492241859436,
+  "quality": 0.905149277235603,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1792,
+  "factors": {
+   "distance": 0.1792,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-233175652",
+  "crop": 0,
+  "status": "known",
+  "truth": "Strix varia",
+  "state": "known",
+  "closest": "Strix varia",
+  "similarity": 0.663148106270772,
+  "threshold": 0.41160064935684204,
+  "quality": 0.9611058310940869,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1781,
+  "factors": {
+   "distance": 0.1781,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-29138358",
+  "crop": 0,
+  "status": "known",
+  "truth": "Tamiasciurus hudsonicus",
+  "state": "unfamiliar",
+  "closest": "Tamiasciurus hudsonicus",
+  "similarity": 0.39031463702865504,
+  "threshold": 0.4245451092720032,
+  "quality": 0.8743360195159119,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.5432,
+  "factors": {
+   "distance": 0.2932,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.09200791269540787,
+   -0.05625075101852417
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-298438391",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7892325333579,
+  "threshold": 0.444174200296402,
+  "quality": 0.9580535429772215,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1111,
+  "factors": {
+   "distance": 0.1111,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-248954756",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.64234752174547,
+  "threshold": 0.444174200296402,
+  "quality": 0.9352562349129894,
+  "reasons": [],
+  "external": null,
+  "priority": 0.184,
+  "factors": {
+   "distance": 0.184,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-242522302",
+  "crop": 0,
+  "status": "known",
+  "truth": "Pseudacris crucifer",
+  "state": "unfamiliar",
+  "closest": "Pseudacris crucifer",
+  "similarity": 0.4442676721872039,
+  "threshold": 0.5401754379272461,
+  "quality": 0.9534480393722233,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Rallus limicola",
+  "priority": 0.7414000000000001,
+  "factors": {
+   "distance": 0.2914,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.16179409623146057,
+   0.017803333699703217
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-83206153",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lithobates catesbeianus",
+  "state": "known",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.6565260391830761,
+  "threshold": 0.4816564917564392,
+  "quality": 0.9439693840917072,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1783,
+  "factors": {
+   "distance": 0.1783,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-382538924",
+  "crop": 0,
+  "status": "known",
+  "truth": "Turdus migratorius",
+  "state": "known",
+  "closest": "Turdus migratorius",
+  "similarity": 0.5871047162954652,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9067225369677067,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2059,
+  "factors": {
+   "distance": 0.2059,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-161276259",
+  "crop": 0,
+  "status": "known",
+  "truth": "Zenaida macroura",
+  "state": "known",
+  "closest": "Zenaida macroura",
+  "similarity": 0.7238625320238756,
+  "threshold": 0.509453296661377,
+  "quality": 0.9687469210756698,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1471,
+  "factors": {
+   "distance": 0.1471,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-388780558",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cyanocitta cristata",
+  "state": "unfamiliar",
+  "closest": "Cyanocitta cristata",
+  "similarity": 0.49345629041542516,
+  "threshold": 0.4978703558444977,
+  "quality": 0.9557931241949795,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7162999999999999,
+  "factors": {
+   "distance": 0.2663,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.08365128934383392,
+   -0.009491830132901669
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-350027830",
+  "crop": 0,
+  "status": "known",
+  "truth": "Cardinalis cardinalis",
+  "state": "known",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.5561792166312226,
+  "threshold": 0.5336339473724365,
+  "quality": 0.9148197337315065,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2233,
+  "factors": {
+   "distance": 0.2233,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-349414339",
+  "crop": 0,
+  "status": "known",
+  "truth": "Pseudacris crucifer",
+  "state": "known",
+  "closest": "Pseudacris crucifer",
+  "similarity": 0.6872002518778777,
+  "threshold": 0.5401754379272461,
+  "quality": 0.8464405004418414,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1456,
+  "factors": {
+   "distance": 0.1456,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-401579741",
+  "crop": 0,
+  "status": "known",
+  "truth": "Corvus brachyrhynchos",
+  "state": "unfamiliar",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.5105947675578473,
+  "threshold": 0.5257723927497864,
+  "quality": 0.9544628813473921,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7069000000000001,
+  "factors": {
+   "distance": 0.2569,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.021904217079281807,
+   -0.06454458832740784
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-385603129",
+  "crop": 0,
+  "status": "known",
+  "truth": "Bubo virginianus",
+  "state": "unfamiliar",
+  "closest": "Bubo virginianus",
+  "similarity": 0.4098346068539804,
+  "threshold": 0.4406181275844574,
+  "quality": 0.9265906197011916,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7507999999999999,
+  "factors": {
+   "distance": 0.3008,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.2503456473350525,
+   -0.050245556980371475
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-291757852",
+  "crop": 0,
+  "status": "known",
+  "truth": "Sciurus carolinensis",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.6775214452315131,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9653421420847189,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1712,
+  "factors": {
+   "distance": 0.1712,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-249153843",
+  "crop": 0,
+  "status": "known",
+  "truth": "Turdus migratorius",
+  "state": "known",
+  "closest": "Turdus migratorius",
+  "similarity": 0.4516439185194848,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9100666260179539,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2745,
+  "factors": {
+   "distance": 0.2745,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-413563890",
+  "crop": 0,
+  "status": "known",
+  "truth": "Bubo virginianus",
+  "state": "known",
+  "closest": "Bubo virginianus",
+  "similarity": 0.5241531433337363,
+  "threshold": 0.4406181275844574,
+  "quality": 0.9535903895255414,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2496,
+  "factors": {
+   "distance": 0.2496,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-50213194",
+  "crop": 0,
+  "status": "known",
+  "truth": "Zenaida macroura",
+  "state": "known",
+  "closest": "Zenaida macroura",
+  "similarity": 0.6421548454236359,
+  "threshold": 0.509453296661377,
+  "quality": 0.9618181475663437,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1893,
+  "factors": {
+   "distance": 0.1893,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-348323936",
+  "crop": 0,
+  "status": "known",
+  "truth": "Sciurus carolinensis",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.3758890703884838,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9338940244256344,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Spinus psaltria",
+  "priority": 0.9705999999999999,
+  "factors": {
+   "distance": 0.3206,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.036148801445961,
+   0.03625311702489853
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-355888367",
+  "crop": 0,
+  "status": "known",
+  "truth": "Strix varia",
+  "state": "known",
+  "closest": "Strix varia",
+  "similarity": 0.4320528545378195,
+  "threshold": 0.41160064935684204,
+  "quality": 0.9264351211370238,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2894,
+  "factors": {
+   "distance": 0.2894,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-179039101",
+  "crop": 0,
+  "status": "known",
+  "truth": "Vulpes vulpes",
+  "state": "unfamiliar",
+  "closest": "Vulpes vulpes",
+  "similarity": 0.38434980693002346,
+  "threshold": 0.4632762372493744,
+  "quality": 0.8389198790131954,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Buteo lineatus",
+  "priority": 0.5341,
+  "factors": {
+   "distance": 0.2841,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.1338568478822708,
+   -0.08429663628339767
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-340514108",
+  "crop": 0,
+  "status": "known",
+  "truth": "Turdus migratorius",
+  "state": "known",
+  "closest": "Turdus migratorius",
+  "similarity": 0.6988490501108773,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9128533545431127,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1512,
+  "factors": {
+   "distance": 0.1512,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-356970052",
+  "crop": 0,
+  "status": "known",
+  "truth": "Pseudacris crucifer",
+  "state": "known",
+  "closest": "Pseudacris crucifer",
+  "similarity": 0.7669549622999369,
+  "threshold": 0.5401754379272461,
+  "quality": 0.9141319497792103,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1172,
+  "factors": {
+   "distance": 0.1172,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-177903457",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lithobates catesbeianus",
+  "state": "unfamiliar",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.46464684611433404,
+  "threshold": 0.5210663080215454,
+  "quality": 0.9114479657780423,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Lithobates clamitans",
+  "priority": 0.5184,
+  "factors": {
+   "distance": 0.2684,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.16191430389881134,
+   -0.06801538914442062
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-272327725",
+  "crop": 0,
+  "status": "known",
+  "truth": "Corvus brachyrhynchos",
+  "state": "unfamiliar",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.4977862678682093,
+  "threshold": 0.5257723927497864,
+  "quality": 0.8856621384286251,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6946000000000001,
+  "factors": {
+   "distance": 0.2446,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.03239814192056656,
+   -0.05262456461787224
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-370759057",
+  "crop": 0,
+  "status": "known",
+  "truth": "Pseudacris crucifer",
+  "state": "known",
+  "closest": "Pseudacris crucifer",
+  "similarity": 0.598038103091455,
+  "threshold": 0.5401754379272461,
+  "quality": 0.8370351382695546,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1851,
+  "factors": {
+   "distance": 0.1851,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-117071446",
+  "crop": 0,
+  "status": "known",
+  "truth": "Anaxyrus americanus",
+  "state": "known",
+  "closest": "Pseudacris crucifer",
+  "similarity": 0.7553350236306031,
+  "threshold": 0.5401754379272461,
+  "quality": 0.926343818250254,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1247,
+  "factors": {
+   "distance": 0.1247,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-416837814",
+  "crop": 0,
+  "status": "known",
+  "truth": "Pterophylla camellifolia",
+  "state": "unfamiliar",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.3154484584197297,
+  "threshold": 0.5210663080215454,
+  "quality": 0.8717230908684482,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Neotibicen pruinosus",
+  "priority": 0.9782,
+  "factors": {
+   "distance": 0.3282,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.09973624348640442,
+   0.02090609446167946
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-193399721",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.6696264561520996,
+  "threshold": 0.444174200296402,
+  "quality": 0.8972869768884989,
+  "reasons": [],
+  "external": null,
+  "priority": 0.163,
+  "factors": {
+   "distance": 0.163,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-391981170",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.4163020038275799,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9549386331371966,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7565999999999999,
+  "factors": {
+   "distance": 0.3066,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.25025683641433716,
+   -0.017258400097489357
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-115905363",
+  "crop": null,
+  "status": "held",
+  "truth": "Anaxyrus fowleri",
+  "state": "unfamiliar",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.3765939499943783,
+  "threshold": 0.5659682750701904,
+  "quality": 0.926643135284381,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Anaxyrus fowleri",
+  "priority": 0.9677,
+  "factors": {
+   "distance": 0.3177,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.42367205023765564,
+   0.06371784955263138
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-278385516",
+  "crop": null,
+  "status": "held",
+  "truth": "Anaxyrus fowleri",
+  "state": "unfamiliar",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.25445531092873636,
+  "threshold": 0.5659682750701904,
+  "quality": 0.8541461313191585,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Anaxyrus fowleri",
+  "priority": 1.0002,
+  "factors": {
+   "distance": 0.3502,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.5736692547798157,
+   0.08410874009132385
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-164425837",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.2353165543589984,
+  "threshold": 0.4572492241859436,
+  "quality": 0.7788155030052679,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7776000000000001,
+  "factors": {
+   "distance": 0.3276,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.3013582229614258,
+   0.556509792804718
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-100328044",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.48303049378611945,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9113158477369607,
+  "reasons": [],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.2591,
+  "factors": {
+   "distance": 0.2591,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-41061856",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.5131582513874609,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9452277351174084,
+  "reasons": [],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.2531,
+  "factors": {
+   "distance": 0.2531,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-58027421",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.24282297102901318,
+  "threshold": 0.5257723927497864,
+  "quality": 0.787378077428437,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Aphelocoma californica",
+  "priority": 0.7779,
+  "factors": {
+   "distance": 0.3279,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.097566619515419,
+   0.03580254688858986
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-285264381",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "uncertain",
+  "closest": "Turdus migratorius",
+  "similarity": 0.4005512627084437,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9399470791753928,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": "Pipilo maculatus",
+  "priority": 0.5099,
+  "factors": {
+   "distance": 0.3099,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-125883875",
+  "crop": null,
+  "status": "held",
+  "truth": "Anaxyrus fowleri",
+  "state": "unfamiliar",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.4123611613043683,
+  "threshold": 0.5659682750701904,
+  "quality": 0.8108438688859427,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Anaxyrus fowleri",
+  "priority": 0.7121,
+  "factors": {
+   "distance": 0.2621,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.5571460723876953,
+   0.06401977688074112
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-346216359",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.4896841950957905,
+  "threshold": 0.4572492241859436,
+  "quality": 0.89928953015965,
+  "reasons": [],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.2524,
+  "factors": {
+   "distance": 0.2524,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-267847267",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Cyanocitta cristata",
+  "similarity": 0.4642932282786417,
+  "threshold": 0.4978703558444977,
+  "quality": 0.948995685080669,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7296,
+  "factors": {
+   "distance": 0.2796,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.260377436876297,
+   0.18870331346988678
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-312765465",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.3043542603800736,
+  "threshold": 0.4572492241859436,
+  "quality": 0.5799279486238732,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.6718999999999999,
+  "factors": {
+   "distance": 0.2219,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.2839854061603546,
+   -0.49763959646224976
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-281829945",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.3911289953462483,
+  "threshold": 0.4572492241859436,
+  "quality": 0.931397287870309,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7619,
+  "factors": {
+   "distance": 0.3119,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.2996691167354584,
+   -0.3669835329055786
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-152150414",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Turdus migratorius",
+  "similarity": 0.32976516068648554,
+  "threshold": 0.3858788013458252,
+  "quality": 0.8954024161092471,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.9801,
+  "factors": {
+   "distance": 0.3301,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.3626197874546051,
+   0.4793994128704071
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-402608794",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.5142432775863433,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9144534349172065,
+  "reasons": [],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.2443,
+  "factors": {
+   "distance": 0.2443,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-342502546",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Turdus migratorius",
+  "similarity": 0.3826269784686087,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9147105078435919,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Troglodytes pacificus",
+  "priority": 0.7605999999999999,
+  "factors": {
+   "distance": 0.3106,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.13442805409431458,
+   0.16961802542209625
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-71569660",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.3076165872171238,
+  "threshold": 0.5336339473724365,
+  "quality": 0.9252131951681446,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Picus viridis",
+  "priority": 1.0023,
+  "factors": {
+   "distance": 0.3523,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.0013572466559708118,
+   0.18586157262325287
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-252122245",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Cyanocitta cristata",
+  "similarity": 0.3606568201655334,
+  "threshold": 0.4978703558444977,
+  "quality": 0.9220528490011384,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Buteo jamaicensis",
+  "priority": 0.5742,
+  "factors": {
+   "distance": 0.3242,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   -0.014770598150789738,
+   0.014126282185316086
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-417354776",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.23835162417725103,
+  "threshold": 0.4572492241859436,
+  "quality": 0.852855954878577,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.8072999999999999,
+  "factors": {
+   "distance": 0.3573,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.36083969473838806,
+   0.4745459258556366
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-213603603",
+  "crop": null,
+  "status": "held",
+  "truth": "Anaxyrus fowleri",
+  "state": "unfamiliar",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.3823513665079009,
+  "threshold": 0.5659682750701904,
+  "quality": 0.9187499201180236,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Hyla chrysoscelis",
+  "priority": 0.7621,
+  "factors": {
+   "distance": 0.3121,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.613990068435669,
+   0.04372401908040047
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-273519293",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.3726741466594815,
+  "threshold": 0.4572492241859436,
+  "quality": 0.8768178294140784,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7525,
+  "factors": {
+   "distance": 0.3025,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.3320133090019226,
+   -0.43159738183021545
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-194540634",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.43678565748454257,
+  "threshold": 0.4572492241859436,
+  "quality": 0.9162666352895215,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7338,
+  "factors": {
+   "distance": 0.2838,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.2780839204788208,
+   -0.3108546733856201
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-112470106",
+  "crop": null,
+  "status": "held",
+  "truth": "Anaxyrus fowleri",
+  "state": "unfamiliar",
+  "closest": "Anaxyrus americanus",
+  "similarity": 0.47000633964935234,
+  "threshold": 0.5659682750701904,
+  "quality": 0.8905689733899309,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Anaxyrus fowleri",
+  "priority": 0.7096,
+  "factors": {
+   "distance": 0.2596,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.6629668474197388,
+   0.06620140373706818
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-72987958",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.24398079365143072,
+  "threshold": 0.4572492241859436,
+  "quality": 0.8578051232479342,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.8067,
+  "factors": {
+   "distance": 0.3567,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.3322541415691376,
+   -0.40796515345573425
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-267651734",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.20142502772220347,
+  "threshold": 0.4572492241859436,
+  "quality": 0.8211451486752104,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.8107,
+  "factors": {
+   "distance": 0.3607,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.32243815064430237,
+   0.4920161962509155
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-404287551",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "known",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.48644672147469303,
+  "threshold": 0.4572492241859436,
+  "quality": 0.7712161877037371,
+  "reasons": [],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.2178,
+  "factors": {
+   "distance": 0.2178,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-85715956",
+  "crop": null,
+  "status": "held",
+  "truth": "Anaxyrus fowleri",
+  "state": "known",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.4941483915822853,
+  "threshold": 0.4816564917564392,
+  "quality": 0.9448727053062568,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2629,
+  "factors": {
+   "distance": 0.2629,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-305773291",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.34676730074959067,
+  "threshold": 0.4572492241859436,
+  "quality": 0.926380502825122,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7827999999999999,
+  "factors": {
+   "distance": 0.3328,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.34266042709350586,
+   0.4658438563346863
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-167658098",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "uncertain",
+  "closest": "Bubo virginianus",
+  "similarity": 0.4445175672428106,
+  "threshold": 0.4406181275844574,
+  "quality": 0.9317594001768412,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.4847,
+  "factors": {
+   "distance": 0.2847,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-105187957",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Turdus migratorius",
+  "similarity": 0.3332495193555598,
+  "threshold": 0.3858788013458252,
+  "quality": 0.917283050899478,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.9863999999999999,
+  "factors": {
+   "distance": 0.3364,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.2164498120546341,
+   0.4127797484397888
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-142849483",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "known",
+  "closest": "Turdus migratorius",
+  "similarity": 0.3977182038119578,
+  "threshold": 0.3858788013458252,
+  "quality": 0.8706155343592074,
+  "reasons": [],
+  "external": "Piranga ludoviciana",
+  "priority": 0.2884,
+  "factors": {
+   "distance": 0.2884,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-335495264",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.4332422519234143,
+  "threshold": 0.4572492241859436,
+  "quality": 0.8203867597339722,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7057,
+  "factors": {
+   "distance": 0.2557,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.3679996132850647,
+   -0.4211522340774536
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-411682347",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "uncertain",
+  "closest": "Turdus migratorius",
+  "similarity": 0.4676115818369174,
+  "threshold": 0.3858788013458252,
+  "quality": 0.9336487767933179,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.4734,
+  "factors": {
+   "distance": 0.2734,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-129177741",
+  "crop": null,
+  "status": "held",
+  "truth": "Cyanocitta stelleri",
+  "state": "unfamiliar",
+  "closest": "Sciurus carolinensis",
+  "similarity": 0.3332485802590067,
+  "threshold": 0.4572492241859436,
+  "quality": 0.8942199796737831,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cyanocitta stelleri",
+  "priority": 0.7779,
+  "factors": {
+   "distance": 0.3279,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.36770111322402954,
+   -0.4084745943546295
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "audio-3-155642-A-11.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "sea_waves",
+  "state": "environment",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.15717241492562545,
+  "threshold": 0.5257723927497864,
+  "quality": 0.026799255862589542,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Hippolais icterina",
+  "priority": 0.0124,
+  "factors": {
+   "distance": 0.0124,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-88409-A-45.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "train",
+  "state": "environment",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.17978753581325552,
+  "threshold": 0.4816564917564392,
+  "quality": 0.13642327469970023,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Cygnus buccinator",
+  "priority": 0.0615,
+  "factors": {
+   "distance": 0.0615,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-50060-A-10.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "rain",
+  "state": "environment",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.17107117782854378,
+  "threshold": 0.5210663080215454,
+  "quality": 0.0744738574708488,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Coturnix coturnix",
+  "priority": 0.234,
+  "factors": {
+   "distance": 0.034,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-136451-A-45.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "train",
+  "state": "environment",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.18119567244058454,
+  "threshold": 0.4816564917564392,
+  "quality": 0.062201296938788085,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Mesembrinibis cayennensis",
+  "priority": 0.028,
+  "factors": {
+   "distance": 0.028,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-22882-A-44.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "engine",
+  "state": "environment",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.13800006862659248,
+  "threshold": 0.5257723927497864,
+  "quality": 0.05449956837512522,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.2258,
+  "factors": {
+   "distance": 0.0258,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-2-104105-A-19.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "thunderstorm",
+  "state": "environment",
+  "closest": "Bubo virginianus",
+  "similarity": 0.35231071744689,
+  "threshold": 0.4406181275844574,
+  "quality": 0.0728223317057693,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.0259,
+  "factors": {
+   "distance": 0.0259,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-2-101676-A-10.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "rain",
+  "state": "environment",
+  "closest": "Canis latrans",
+  "similarity": 0.1588814802724257,
+  "threshold": 0.444174200296402,
+  "quality": 0.03338591551086124,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Cygnus buccinator",
+  "priority": 0.0154,
+  "factors": {
+   "distance": 0.0154,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-70300-A-45.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "train",
+  "state": "uncertain",
+  "closest": "Cyanocitta cristata",
+  "similarity": 0.20614372774128184,
+  "threshold": 0.4978703558444977,
+  "quality": 0.19309737397476268,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Poecile atricapillus",
+  "priority": 0.2843,
+  "factors": {
+   "distance": 0.0843,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-104632-A-12.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "crackling_fire",
+  "state": "uncertain",
+  "closest": "Canis latrans",
+  "similarity": 0.2829181141355368,
+  "threshold": 0.444174200296402,
+  "quality": 0.3433217120558629,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Branta canadensis",
+  "priority": 0.33540000000000003,
+  "factors": {
+   "distance": 0.1354,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-128160-A-44.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "engine",
+  "state": "environment",
+  "closest": "Vulpes vulpes",
+  "similarity": 0.1626805831698784,
+  "threshold": 0.4632762372493744,
+  "quality": 0.09900389634610718,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Zhangixalus moltrechti",
+  "priority": 0.2456,
+  "factors": {
+   "distance": 0.0456,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-4-167063-A-11.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "sea_waves",
+  "state": "environment",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.11786409182152659,
+  "threshold": 0.5257723927497864,
+  "quality": 0.026901182170247756,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Calidris alba",
+  "priority": 0.0131,
+  "factors": {
+   "distance": 0.0131,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-157149-A-10.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "rain",
+  "state": "uncertain",
+  "closest": "Bubo virginianus",
+  "similarity": 0.2968573032768532,
+  "threshold": 0.4406181275844574,
+  "quality": 0.3796875628428892,
+  "reasons": [
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Phasianus colchicus",
+  "priority": 0.3468,
+  "factors": {
+   "distance": 0.1468,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-46744-A-36.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "vacuum_cleaner",
+  "state": "environment",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.19075191476974962,
+  "threshold": 0.5257723927497864,
+  "quality": 0.07738453344142027,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Canis lupus",
+  "priority": 0.2344,
+  "factors": {
+   "distance": 0.0344,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-4-186938-A-44.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "engine",
+  "state": "environment",
+  "closest": "Lithobates catesbeianus",
+  "similarity": 0.18132220910551056,
+  "threshold": 0.4816564917564392,
+  "quality": 0.05414184245807918,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Ciconia ciconia",
+  "priority": 0.0244,
+  "factors": {
+   "distance": 0.0244,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-2-18766-A-12.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "crackling_fire",
+  "state": "environment",
+  "closest": "Bubo virginianus",
+  "similarity": 0.26488906683624236,
+  "threshold": 0.4406181275844574,
+  "quality": 0.05961643216226937,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Leptophyes punctatissima",
+  "priority": 0.0241,
+  "factors": {
+   "distance": 0.0241,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-136608-A-16.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "wind",
+  "state": "unfamiliar",
+  "closest": "Cardinalis cardinalis",
+  "similarity": 0.3148749840872355,
+  "threshold": 0.5336339473724365,
+  "quality": 0.6006038513970637,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Sitta europaea",
+  "priority": 0.6763,
+  "factors": {
+   "distance": 0.2263,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   0.048947401344776154,
+   0.00633969297632575
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "audio-1-56311-A-10.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "rain",
+  "state": "environment",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.17540235056944897,
+  "threshold": 0.5210663080215454,
+  "quality": 0.04167624040451479,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.0189,
+  "factors": {
+   "distance": 0.0189,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-60460-A-36.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "vacuum_cleaner",
+  "state": "environment",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.2781449005945611,
+  "threshold": 0.5210663080215454,
+  "quality": 0.07342364835290034,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.0292,
+  "factors": {
+   "distance": 0.0292,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-159348-A-36.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "vacuum_cleaner",
+  "state": "environment",
+  "closest": "Canis latrans",
+  "similarity": 0.326602205271156,
+  "threshold": 0.444174200296402,
+  "quality": 0.16263678722421546,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.0602,
+  "factors": {
+   "distance": 0.0602,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-156391-A-35.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "washing_machine",
+  "state": "environment",
+  "closest": "Bubo virginianus",
+  "similarity": 0.24734121253704006,
+  "threshold": 0.4406181275844574,
+  "quality": 0.17268620557926762,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Passer montanus",
+  "priority": 0.0715,
+  "factors": {
+   "distance": 0.0715,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-69760-A-16.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "wind",
+  "state": "environment",
+  "closest": "Bubo virginianus",
+  "similarity": 0.25196191535484413,
+  "threshold": 0.4406181275844574,
+  "quality": 0.02854259381856386,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.0117,
+  "factors": {
+   "distance": 0.0117,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-166422-A-11.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "sea_waves",
+  "state": "environment",
+  "closest": "Bubo virginianus",
+  "similarity": 0.17733255140169848,
+  "threshold": 0.4406181275844574,
+  "quality": 0.06871967226537688,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.0311,
+  "factors": {
+   "distance": 0.0311,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-151273-A-35.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "washing_machine",
+  "state": "environment",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.19610096848780967,
+  "threshold": 0.5257723927497864,
+  "quality": 0.058992127163324075,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Dryocopus pileatus",
+  "priority": 0.22610000000000002,
+  "factors": {
+   "distance": 0.0261,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-32373-A-35.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "washing_machine",
+  "state": "environment",
+  "closest": "Pterophylla camellifolia",
+  "similarity": 0.23054580093432656,
+  "threshold": 0.5210663080215454,
+  "quality": 0.11393709065276733,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.2482,
+  "factors": {
+   "distance": 0.0482,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-4-182369-A-12.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "crackling_fire",
+  "state": "environment",
+  "closest": "Bubo virginianus",
+  "similarity": 0.2878341788414005,
+  "threshold": 0.4406181275844574,
+  "quality": 0.0829318700374967,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.2325,
+  "factors": {
+   "distance": 0.0325,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-4-125072-A-19.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "thunderstorm",
+  "state": "environment",
+  "closest": "Vulpes vulpes",
+  "similarity": 0.25935277971070897,
+  "threshold": 0.4632762372493744,
+  "quality": 0.07200315340050176,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": null,
+  "priority": 0.2293,
+  "factors": {
+   "distance": 0.0293,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-154758-A-44.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "engine",
+  "state": "environment",
+  "closest": "Tamiasciurus hudsonicus",
+  "similarity": 0.20693722286960753,
+  "threshold": 0.4245451092720032,
+  "quality": 0.04424983723049996,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Colaptes auratus",
+  "priority": 0.0193,
+  "factors": {
+   "distance": 0.0193,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-2-39443-A-19.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "thunderstorm",
+  "state": "environment",
+  "closest": "Vulpes vulpes",
+  "similarity": 0.29549959746024773,
+  "threshold": 0.4632762372493744,
+  "quality": 0.08801408154631513,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Isophya lemnotica",
+  "priority": 0.0341,
+  "factors": {
+   "distance": 0.0341,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-3-104958-A-12.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "crackling_fire",
+  "state": "uncertain",
+  "closest": "Bubo virginianus",
+  "similarity": 0.27233211804126645,
+  "threshold": 0.4406181275844574,
+  "quality": 0.4367815916897044,
+  "reasons": [
+   "Low activity score"
+  ],
+  "external": "Poecilimon ebneri",
+  "priority": 0.1748,
+  "factors": {
+   "distance": 0.1748,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-2-87781-A-10.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "rain",
+  "state": "environment",
+  "closest": "Canis latrans",
+  "similarity": 0.18499364816643057,
+  "threshold": 0.444174200296402,
+  "quality": 0.17309492295333895,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Limnodynastes dumerilii",
+  "priority": 0.0776,
+  "factors": {
+   "distance": 0.0776,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-2-141682-A-36.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "vacuum_cleaner",
+  "state": "environment",
+  "closest": "Corvus brachyrhynchos",
+  "similarity": 0.15378450031720162,
+  "threshold": 0.5257723927497864,
+  "quality": 0.0771603394708101,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Classifier and prototype disagree",
+   "Low activity score"
+  ],
+  "external": "Buteo platypterus",
+  "priority": 0.2359,
+  "factors": {
+   "distance": 0.0359,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-4-144085-A-16.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "wind",
+  "state": "uncertain",
+  "closest": "Canis latrans",
+  "similarity": 0.3805444041779273,
+  "threshold": 0.444174200296402,
+  "quality": 0.39680891740059837,
+  "reasons": [
+   "Low activity score"
+  ],
+  "external": "Canis lupus",
+  "priority": 0.1352,
+  "factors": {
+   "distance": 0.1352,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "audio-1-137296-A-16.wav",
+  "crop": 0,
+  "status": "environment",
+  "truth": "wind",
+  "state": "environment",
+  "closest": "Vulpes vulpes",
+  "similarity": 0.2692393595375071,
+  "threshold": 0.4632762372493744,
+  "quality": 0.0460871261283861,
+  "reasons": [
+   "Weak activity and prototype support",
+   "Low activity score"
+  ],
+  "external": "Emberiza hortulana",
+  "priority": 0.0185,
+  "factors": {
+   "distance": 0.0185,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ }
+]

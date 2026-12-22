@@ -1,228 +1,89 @@
-# CanopyNet
+# Canopy | Wildlife recognition and ecological monitoring
 
-> **Multimodal AI System for Biodiversity Discovery and Unknown Species Recognition**
+**Ooty Hacks 2026 · Team OTY196 · The Ghost Population**
 
----
+Canopy helps field teams distinguish declining wildlife activity from declining sensor reliability. It combines local audio and image analysis with a separate occupancy model for the organizer's synthetic surveys.
 
-## Problem Statement
+[Four-minute demo](DEMO_GUIDE.md) · [Final report](results/FINAL_HACKATHON_REPORT.md) · [Field plan](results/ghost_population/field_verification_plan.csv) · [Documentation](docs/README.md)
 
-Biodiversity monitoring at scale faces critical challenges:
+## Run locally
 
-- **Species identification at scale:** Traditional taxonomy cannot keep pace with the rate of species discovery and extinction.
-- **Unknown species recognition:** Field observations frequently capture organisms that do not match any known reference in existing databases.
-- **Multimodal data integration:** Biodiversity data comes in diverse forms — audio recordings, images, and structured metadata — that must be unified for accurate analysis.
-- **Resource constraints:** Field researchers and conservation organizations need accessible, automated tools for species classification and discovery.
+On Windows, install uv and ensure curl.exe is on PATH. From the repository root in PowerShell, run setup once for a new checkout.
 
-CanopyNet addresses these challenges by building a unified, multimodal AI system that classifies known species, detects unknown organisms, and clusters novel biodiversity findings.
-
----
-
-## Project Objectives
-
-1. **Audio Recognition:** Build a model that identifies species from environmental audio recordings (bird calls, insect sounds, mammal vocalizations).
-2. **Image Recognition:** Build a model that classifies species from field-captured images (plants, animals, insects).
-3. **Unknown Species Detection:** Detect and cluster organisms that do not match any known reference, flagging potential new species or rare observations.
-4. **Multimodal Fusion:** Combine audio, image, and metadata signals for robust, cross-validated species classification.
-5. **Adaption Labs Integration:** Leverage external biodiversity knowledge bases and adaptive learning systems for continuous improvement.
-
----
-
-## System Architecture Overview
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│                        CanopyNet                            │
-│                                                             │
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌────────────┐ │
-│  │  Audio   │  │  Image   │  │  Unknown │  │  Integration│ │
-│  │  Module  │  │  Module  │  │  Module  │  │   Module   │ │
-│  └────┬─────┘  └────┬─────┘  └────┬─────┘  └─────┬──────┘ │
-│       │             │             │               │        │
-│       └─────────────┴─────────────┴───────────────┘        │
-│                           │                                │
-│              ┌────────────▼────────────┐                   │
-│              │    Adaption Labs        │                   │
-│              │   (Knowledge Base)      │                   │
-│              └─────────────────────────┘                   │
-│                                                             │
-│  Shared: Schemas | Label Mappings | Interfaces             │
-└─────────────────────────────────────────────────────────────┘
+```powershell
+.\setup.ps1
+.\start.ps1
 ```
 
----
+On the prepared demo computer only the second command is needed. Open the printed loopback URL. The default is http://127.0.0.1:8000/ and occupied ports are skipped. Stop with Ctrl+C.
 
-## Team Members & Responsibilities
+Setup downloads the Python environment and frozen foundation models. The repository includes precomputed survey results, evaluation summaries and offline Adaption guidance. The custom heads, class prototypes, raw media, organizer inputs and embedding caches are excluded from Git. See [asset requirements](docs/README.md) before running the complete demo. No API key is required to serve the dashboard.
 
-| Member   | Module        | Responsibility                                              |
-|----------|---------------|-------------------------------------------------------------|
-| **Thiru**   | `audio/`      | Audio recognition model — species identification from recordings |
-| **Arjjun**  | `integration/` | Multimodal fusion, metadata handling, Adaption Labs integration |
-| **Hema**    | `image/`      | Image recognition model — species classification from field images |
-| **Varun**   | `unknown/`    | Unknown species detection, novelty scoring, and clustering  |
+## Explore the four views
 
----
+| View | What to inspect |
+|---|---|
+| Wildlife recognition | Perch v2 audio windows, SpeciesNet animal crops, native and local candidates, activity and uncertainty |
+| Unknown discovery | Separate audio and image PCA views, HDBSCAN membership, outliers and review priorities |
+| Ghost Population | Raw detections versus corrected occupancy, site heatmaps, joint loss and uncertainty |
+| Field verification | 25 visits costing 30 units, including 11 northern, 6 central and 8 southern sites |
 
-## Repository Structure
+## What the evaluation showed
 
-```
-CanopyNet/
-├── audio/                  # Audio recognition module (Thiru)
-│   ├── dataset/            # Audio datasets (raw, processed, metadata)
-│   ├── notebooks/          # Exploratory analysis & experiments
-│   ├── src/                # Source code (preprocessing, training, inference, evaluation)
-│   ├── models/             # Trained model artifacts (gitignored)
-│   ├── outputs/            # Training outputs (gitignored)
-│   └── README.md
-│
-├── image/                  # Image recognition module (Hema)
-│   ├── dataset/            # Image datasets (raw, processed, metadata)
-│   ├── notebooks/          # Exploratory analysis & experiments
-│   ├── src/                # Source code (preprocessing, training, inference, evaluation)
-│   ├── models/             # Trained model artifacts (gitignored)
-│   ├── outputs/            # Training outputs (gitignored)
-│   └── README.md
-│
-├── unknown/                # Unknown species detection (Varun)
-│   ├── dataset/            # Reference & field datasets
-│   ├── notebooks/          # Exploratory analysis & experiments
-│   ├── src/                # Source code (preprocessing, embeddings, clustering, detection, evaluation)
-│   ├── models/             # Trained model artifacts (gitignored)
-│   ├── outputs/            # Training outputs (gitignored)
-│   └── README.md
-│
-├── integration/            # Multimodal fusion (Arjjun)
-│   ├── dataset/            # Fusion training datasets
-│   ├── src/                # Source code (fusion, metadata, inference, evaluation)
-│   ├── models/             # Trained model artifacts (gitignored)
-│   ├── tests/              # Integration tests
-│   └── README.md
-│
-├── adaption/               # Adaption Labs integration
-│   ├── datasets/           # External knowledge base data
-│   ├── training/           # Adaptive learning modules
-│   ├── evaluation/         # Performance tracking
-│   ├── checkpoints/        # Model checkpoints (gitignored)
-│   └── README.md
-│
-├── shared/                 # Shared resources
-│   ├── schemas/            # Data schemas & contracts
-│   ├── label-mappings/     # Species label mappings
-│   ├── interfaces/         # Model interface specifications
-│   └── README.md
-│
-├── docs/                   # Documentation
-│   ├── architecture/       # System architecture docs
-│   ├── datasets/           # Dataset documentation
-│   ├── setup/              # Setup & configuration guides
-│   └── README.md
-│
-├── scripts/                # Utility & automation scripts
-│   └── README.md
-│
-├── .gitignore              # Git ignore rules
-├── LICENSE                 # Project license
-└── requirements.txt        # Python dependencies
+Across five whole-site CAL folds the temporal model achieved **0.0635 Brier score** versus **0.2550** for any detection. There are no BLIND labels. The 4,800 estimates describe presence and cannot establish animal counts.
+
+Unfamiliar recall was 24/34 for audio and 90/117 for images. Known examples also triggered false alarms. Each modality produced one broad cluster with weak species agreement. Treat clusters as review queues. Cross-modal demonstration pairs use simulated site and time metadata.
+
+## Implementation notes
+
+## Prediction reliability and frozen features
+
+See the [Phase 1B and 2A report](results/PHASE_1B_2A_REPORT.md) for measured results, sources, limitations and replay instructions. The recording candidates retain the Phase 1 peak ranking. Each candidate includes a mean over **every** window, top-five frequency and strongest interval. Raw peak logits are available for comparison. These rankings cannot establish simultaneous presence. Species calibration is pending for both models.
+
+Use the offline extractor from the repository root after running `. .\scripts\env.ps1` in PowerShell. For example, run the following Python code with the project interpreter.
+
+```python
+from pathlib import Path
+from backend.audio.perch_inference import Model
+from backend.embeddings import cached
+from backend.main import roots
+
+record, vectors, hit = cached("audio", Path("samples/audio/bird.ogg"),
+                              lambda: Model(roots["audio"]))
+print(record["result"]["windows"][0]["start"], vectors.shape, hit)
 ```
 
----
+For images import `Model` from `backend.image.speciesnet_inference`, use `"image"` for both keys and read `record["result"]["regions"]`. Each row corresponds to its window or retained animal region in list order. A blank image produces zero rows. For batches, pass a lazy singleton factory as in `scripts/pilot.py`. For direct extraction without persistence, use `model.extract(path)` to get predictions and a float32 array. Browser uploads remain temporary. Local cache metadata can contain source paths and labels. Keep it private.
 
-## ⚠️ Dataset & Model Weight Warning
+## Start
 
-> **CRITICAL: Do NOT commit datasets or model weights to this repository.**
->
-> - **Datasets** (audio files, images, video files, raw/processed data) must be stored externally (e.g., cloud storage, S3, GCS) and referenced via configuration.
-> - **Model checkpoints** (`.pt`, `.pth`, `.ckpt`, `.onnx`, `.h5`, `.safetensors`) must be stored in a separate model artifact registry (e.g., MLflow, Hugging Face Hub, S3).
-> - **Credentials** (API keys, tokens, environment variables) must NEVER be committed. Use `.env` files listed in `.gitignore`.
->
-> Violating this rule will cause repository bloat, security risks, and CI/CD failures.
-
----
-
-## Dataset Management Instructions
-
-1. **External Storage:** Large datasets should be stored in cloud storage (S3, GCS, Azure Blob) or a dedicated data lake.
-2. **Local Development:** For local development, use symbolic links or mount points to reference external datasets.
-3. **Metadata Only:** This repository stores only dataset metadata, schemas, and label mappings — not the raw data itself.
-4. **Data Versioning:** Use DVC (Data Version Control) or similar tools for dataset versioning if needed.
-
----
-
-## Local Setup Instructions
-
-### Prerequisites
-
-- Python 3.10+
-- Git
-- GitHub CLI (optional, for repository management)
-
-### Steps
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/Thirukarthick06/Canopy-System.git
-cd Canopy-System
-
-# 2. Create a virtual environment
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. (Optional) Set up environment variables
-cp .env.example .env  # Edit with your local credentials
+```powershell
+cd D:\OotyHacks\Canopy-System
+.\start.ps1
 ```
 
----
+Open the URL printed by the launcher. Stop with Ctrl+C. For the installation on this PC see [SETUP_REPORT.md](SETUP_REPORT.md).
 
-## Development Workflow
+For a fresh checkout, install **uv** and have **curl.exe** available on PATH. In the project folder run `.\setup.ps1` before starting. Setup downloads Python 3.11 if needed, creates `.venv`, installs the tested package versions and checks the model files. Internet access is required for missing downloads. Keep `.cache/UV_PYTHON_INSTALL_DIR` because it holds the interpreter. Settings in `scripts/env.ps1` put temporary files and caches under this project. The lab uses `scripts/lab.txt` and `scripts/locked.txt`. The repository's earlier requirements file is unrelated to this setup.
 
-### Branching Strategy
+## Try it
 
-- **`main`** — Stable, shared branch. All team branches merge here.
-- **`thiru`** — Audio recognition development.
-- **`arjjun`** — Multimodal fusion & Adaption Labs integration.
-- **`hema`** — Image recognition development.
-- **`varun`** — Unknown species detection & clustering.
+Choose Audio Analysis or Image Analysis and drop a file or use Browse files. Select Analyse, then expand any window or region for detail. Replace accepts another file. History lasts until refresh or Clear history. Uploaded files are removed after each request. Smoke tests write local JSON under `results/`.
 
-### Workflow
+- **Audio** accepts WAV, MP3, FLAC and OGG up to 10 minutes, 8–192 kHz and eight channels. Browser playback depends on codec availability. The backend averages channels, resamples to 32 kHz and runs non-overlapping five-second windows with zero padding at the end. Timestamps exclude padding.
+- **Image** accepts JPG, JPEG, PNG and WebP up to 24 megapixels. The decoder applies EXIF orientation. Toggle the green overlay to inspect the original. Every displayed box is an animal detection scoring at least 0.20. The official crop classifier provides per-region results when available. Its top five may differ from the final ensemble decision, which can select a broader taxon. With no qualifying animal box the UI shows no species.
+- **Both** accept up to 64 MiB per file. One worker stays resident. Changing input type reloads the corresponding model on the next analysis. Ready means installed and available for loading. Loading covers processing too.
+- **Robustness Testing** runs in the browser. Analyse the original, choose a setting, click Preview setting and analyse again to compare the leading predictions. Select Original and preview to reset. Audio previews use up to two minutes, browser decoding, mono 32 kHz PCM16 and optional −12 dB volume or RMS-scaled white noise or a looped recording at 20, 10, 5, 0 or −5 dB SNR. A common gain prevents clipping. White noise changes on each preview. Image options include dimming, blur, quarter dimensions, centre occlusion and contrast reduction. Synthetic outputs leave source files unchanged.
 
-1. Pull latest `main`: `git pull origin main`
-2. Create feature branch from your team branch: `git checkout <team-branch>`
-3. Make changes, commit with clear messages.
-4. Open a Pull Request to `main` for review.
-5. Resolve review feedback, then merge.
+## Scores and sources
 
-### Commit Message Convention
+[Perch](https://github.com/google-research/perch) runs the TensorFlow SavedModel from [Kaggle CPU release 1](https://www.kaggle.com/models/google/bird-vocalization-classifier/TensorFlow2/perch_v2_cpu/1) in `models/audio/perch_v2`. The UI displays the native raw logit and a softmax score over all 14,795 classes for each window. Each recording score is that label's maximum window score, paired with the logit from the winning window. These scores are uncalibrated and recording scores need not sum to one. The pinned label file uses spaces in scientific names and single tokens or underscores for sound events. Both groups are ranked separately after softmax. Common names come from matching the supplied eBird codes to [Cornell's 2021 taxonomy](https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=csv&version=2021&cat=species). Unmatched labels keep the scientific name.
 
-```
-<type>: <description>
+[SpeciesNet](https://github.com/google/cameratrapai) uses the [v4.0.3a crop bundle](https://www.kaggle.com/models/google/speciesnet/PyTorch/v4.0.3a/1) and the [MegaDetector file specified by its configuration](https://github.com/agentmorris/MegaDetector/releases/download/v5.0/md_v5a.0.1.pt). Both live in `models/image/speciesnet` with the original metadata. The detector filename is the URL sanitized by the package. Geofencing is disabled. Detection confidence measures the region's animal score. Classifier scores describe the crop. The final ensemble score reflects the package's decision.
 
-Types: feat, fix, docs, chore, refactor, test
-```
+## Diagnostics
 
----
-
-## Current Phase
-
-**Phase 1 — Repository Setup** ✅
-
-- [x] Repository structure created
-- [x] README files for all modules
-- [x] `.gitignore` configured (datasets, models, credentials excluded)
-- [x] Shared model interface specifications defined
-- [x] Git initialized with initial commit
-- [x] Team branches created (`thiru`, `arjjun`, `hema`, `varun`)
-- [x] All branches pushed to remote
-
-**Upcoming — Phase 2:** Dataset preparation, model architecture design, and training pipeline development.
-
----
-
-## License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
----
-
-*CanopyNet — Decoding biodiversity, one signal at a time.*
+- For missing files run `.\setup.ps1` again. If a model download was interrupted and extraction fails, remove only the affected incomplete archive under `.cache` and retry. Check access to Kaggle, GitHub, PyPI and eBird.
+- Allow time for the first load after switching models. If a worker exits, close memory-intensive applications, restart and try a smaller file. For decoding errors, try PCM WAV or RGB JPEG.
+- If port 8000 is occupied, check whether Canopy is already running. Use [health](http://127.0.0.1:8000/api/health), [model status](http://127.0.0.1:8000/api/models/status) or [API docs](http://127.0.0.1:8000/docs). POST a multipart field named `file` to `/api/predict/audio` or `/api/predict/image`.
+- With the server running, execute `.\.venv\Scripts\python.exe scripts\smoke.py` in a second PowerShell window. Samples and model files are ignored by Git. For another checkout, save the [Perch test clip](https://raw.githubusercontent.com/google-research/perch/main/chirp/tests/testdata/21100_36_48.ogg) as `samples/audio/bird.ogg`, the [PyTorch photo](https://raw.githubusercontent.com/pytorch/hub/master/images/dog.jpg) as `samples/images/dog.jpg` and the optional [University of Minnesota camera-trap example](https://raw.githubusercontent.com/google/cameratrapai/main/images/sample_image_oct.jpg) as `samples/images/armadillo.jpg`.

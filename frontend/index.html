@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canopy — Wildlife Model Testing Lab</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/mission.css">
+<header><nav>
+<svg viewBox="0 0 48 48" width="44" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#c5ee88"/><path fill="#154738" d="M11 30Q8 12 36 10Q39 35 17 34L31 17L12 38L10 36L24 20Z"/></svg>
+<b>Canopy</b><span>Biodiversity intelligence</span><aside>Offline · Local session</aside>
+</nav></header>
+<main>
+<div id="views" class="row" aria-label="Workspaces">
+<button class="active" data-view="lab">Wildlife recognition</button>
+<button data-view="discovery">Unknown discovery</button>
+<button data-view="ghost">Ghost Population</button>
+<button data-view="field">Field verification</button>
+</div>
+<div id="lab">
+<div class="row"><div class="tabs"><button id="audio">Audio Analysis</button><button id="image">Image Analysis</button></div>
+<div id="status"></div></div>
+<div class="grid">
+<section><small id="model"></small><h1 id="title"></h1>
+<label>Local examples <select id="preset" aria-label="Local examples"></select></label>
+<input id="file" type="file" hidden>
+<div id="drop">
+<svg width="154" height="62" viewBox="0 0 154 62" id="art" aria-hidden="true"></svg>
+<strong id="prompt"></strong><p id="formats"></p>
+<button id="browse">Browse files</button>
+</div>
+<div id="preview" hidden>
+<div id="picture"><img id="photo" alt="Uploaded preview"><div id="boxes"></div></div>
+<label id="toggle" hidden><input id="show" type="checkbox" checked> Show animal regions</label>
+<audio controls id="player"></audio>
+<canvas id="spectrum" width="800" height="200" hidden aria-label="Original recording spectrum, 0–16 kHz from bottom to top"></canvas>
+<div id="spectrumLabel" hidden>Original recording · 0–16 kHz ↑ · time →</div>
+<div class="row"><strong id="filename"></strong><button id="change">Replace</button></div>
+<details id="robust"><summary>Robustness Testing</summary>
+<p>Analyse the original first for a side-by-side comparison.</p>
+<select id="effect" aria-label="Synthetic degradation"></select>
+<select id="snr" hidden aria-label="Signal to noise ratio"></select>
+<input id="noise" hidden type="file" accept=".wav,.mp3,.flac,.ogg" aria-label="Environmental noise recording">
+<button id="apply">Preview setting</button>
+</details>
+<strong id="variant"></strong>
+<audio controls hidden id="modified"></audio>
+</div>
+<button id="analyse" disabled></button><div id="alert" role="alert"></div>
+</section>
+<section><small>Model output</small><h2>Predictions</h2><div id="results" aria-live="polite"></div></section>
+</div>
+<section><div class="row"><h2>Session history</h2><button id="clear">Clear history</button></div>
+<div class="scroll"><table><thead><tr><th>Filename</th><th>Model</th><th>Top prediction</th><th>Score</th><th>Inference</th></tr></thead><tbody></tbody></table></div></section>
+<section id="evidence"><small>Evidence correlation</small><h2>Compare observations</h2>
+<p>Record the verified site and local capture time for the current result. Compare the last saved audio and image within 15 minutes. Choose a single image crop.</p>
+<input id="locationId" placeholder="Verified site" aria-label="Verified site">
+<input id="captured" type="datetime-local" aria-label="Capture time">
+<select id="crop" aria-label="Image region"><option>Recording</option></select>
+<button id="record">Save current evidence</button>
+<div id="match"></div>
+<details id="scenario"><summary>Demo · synthetic pairing of real model outputs</summary><div id="example"></div></details>
+</section></div>
+<div id="discovery" hidden></div><div id="ghost" hidden></div><div id="field" hidden></div>
+<div id="notice" role="alert"></div>
+</main><script src="/effects.js"></script><script src="/lab.js"></script><script src="/mission.js"></script><script src="/ghost.js"></script></html>

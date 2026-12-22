@@ -1,0 +1,147 @@
+{
+ "config": {
+  "model": "speciesnet",
+  "version": "4.0.3a/1",
+  "package": "5.0.6",
+  "detector": "md_v5a.0.1",
+  "threshold": 0.2,
+  "crop": "official-480",
+  "orientation": "EXIF",
+  "geofence": false,
+  "layer": "SpeciesNet/efficientnetv2-m/avg_pool/Mean_Squeeze__3825",
+  "dimension": 1280
+ },
+ "classes": [
+  "Canis familiaris",
+  "Canis latrans",
+  "Didelphis virginiana",
+  "Felis catus",
+  "Lynx rufus",
+  "Procyon lotor"
+ ],
+ "dimension": 1280,
+ "seed": 1247,
+ "split_sha256": "8248cd42c6a4d2f057d0a725545af677aa3d5f7e9c14ae44c642eebcb97b9130",
+ "variants_sha256": "cf9bd6c6ce496aa19964e93b0f5d4b10450c4eab0efd3d2048fbdaf905613fd2",
+ "normalization": "unit rows, audio unit mean",
+ "torch": "2.8.0+cpu",
+ "sklearn": "1.6.1",
+ "fits": {
+  "logistic_regression": {
+   "filename": "logistic_regression.joblib",
+   "bytes": 62807,
+   "train_s": 0.09052209999936167,
+   "ms": 0.10232699998596217,
+   "n": 613,
+   "epoch_or_C": 1
+  },
+  "mlp": {
+   "filename": "mlp.pt",
+   "bytes": 1449061,
+   "train_s": 2.5249804000013683,
+   "ms": 0.09573299998010043,
+   "n": 613,
+   "epoch_or_C": 2
+  },
+  "logistic_regression_aug": {
+   "filename": "logistic_regression_aug.joblib",
+   "bytes": 62807,
+   "train_s": 0.11297590000322089,
+   "ms": 0.10393500000645872,
+   "n": 720,
+   "epoch_or_C": 1
+  },
+  "mlp_aug": {
+   "filename": "mlp_aug.pt",
+   "bytes": 1449109,
+   "train_s": 0.35362220000024536,
+   "ms": 0.09983400002965936,
+   "n": 720,
+   "epoch_or_C": 2
+  }
+ },
+ "nearest_batch_ms_each": 0.02239394571708947,
+ "selected": "logistic_regression_aug.joblib",
+ "supported": [
+  "Canis familiaris",
+  "Canis latrans",
+  "Didelphis virginiana",
+  "Felis catus",
+  "Lynx rufus",
+  "Procyon lotor"
+ ],
+ "metrics": {
+  "validation_clean_all": {
+   "native": 0.9745151307082226,
+   "restricted": 0.9876016260162602,
+   "nearest": 0.9719176818014028,
+   "logistic_regression": 0.9801795577332321,
+   "mlp": 0.9801795577332321,
+   "logistic_regression_aug": 0.9801795577332321,
+   "mlp_aug": 0.9801795577332321
+  },
+  "validation_clean_detected": {
+   "native": 0.9868647717484927,
+   "restricted": 1.0,
+   "nearest": 0.9841224824208376,
+   "logistic_regression": 0.9925779317169718,
+   "mlp": 0.9925779317169718,
+   "logistic_regression_aug": 0.9925779317169718,
+   "mlp_aug": 0.9925779317169718
+  },
+  "validation_degraded_all": {
+   "native": 0.8396322414638554,
+   "restricted": 0.8887085466032835,
+   "nearest": 0.8748494195862616,
+   "logistic_regression": 0.8830108488003227,
+   "mlp": 0.8672753106715371,
+   "logistic_regression_aug": 0.8837041933961061,
+   "mlp_aug": 0.8830108488003224
+  },
+  "validation_degraded_detected": {
+   "native": 0.8936787277540561,
+   "restricted": 0.9420351913375168,
+   "nearest": 0.9284208737038925,
+   "logistic_regression": 0.9369709651487209,
+   "mlp": 0.9193744164332399,
+   "logistic_regression_aug": 0.9370766370766371,
+   "mlp_aug": 0.9362394065224254
+  },
+  "test_clean_all": {
+   "native": 0.8954188913744021,
+   "restricted": 0.8949002508557614,
+   "nearest": 0.8855860176564394,
+   "logistic_regression": 0.8847275909243265,
+   "mlp": 0.9012896889710258,
+   "logistic_regression_aug": 0.8761385208181425,
+   "mlp_aug": 0.8693569074635809
+  },
+  "test_clean_detected": {
+   "native": 0.9068187930182061,
+   "restricted": 0.9059836572880052,
+   "nearest": 0.8969859193002434,
+   "logistic_regression": 0.8959564277345587,
+   "mlp": 0.9126105681009625,
+   "logistic_regression_aug": 0.8872706222375218,
+   "mlp_aug": 0.88048900888296
+  },
+  "test_degraded_all": {
+   "native": 0.8180878289237423,
+   "restricted": 0.8262517242032441,
+   "nearest": 0.8420168628943814,
+   "logistic_regression": 0.864019986836761,
+   "mlp": 0.848751664474617,
+   "logistic_regression_aug": 0.8639176380181092,
+   "mlp_aug": 0.8639176380181092
+  },
+  "test_degraded_detected": {
+   "native": 0.8800842898134863,
+   "restricted": 0.8848446712896841,
+   "nearest": 0.9021079620823866,
+   "logistic_regression": 0.9251386040859725,
+   "mlp": 0.9085808763558125,
+   "logistic_regression_aug": 0.9258248695748695,
+   "mlp_aug": 0.9258248695748695
+  }
+ }
+}

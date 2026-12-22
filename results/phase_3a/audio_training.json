@@ -1,0 +1,131 @@
+{
+ "config": {
+  "model": "perch_v2",
+  "version": "cpu/1",
+  "rate": 32000,
+  "samples": 160000,
+  "mono": "mean",
+  "resampling": "polyphase",
+  "pad": "right-zero",
+  "stride": 160000,
+  "layer": "embedding",
+  "dimension": 1536
+ },
+ "classes": [
+  "Anaxyrus americanus",
+  "Bubo virginianus",
+  "Canis latrans",
+  "Cardinalis cardinalis",
+  "Corvus brachyrhynchos",
+  "Cyanocitta cristata",
+  "Lithobates catesbeianus",
+  "Pseudacris crucifer",
+  "Pterophylla camellifolia",
+  "Sciurus carolinensis",
+  "Strix varia",
+  "Tamiasciurus hudsonicus",
+  "Turdus migratorius",
+  "Vulpes vulpes",
+  "Zenaida macroura"
+ ],
+ "dimension": 1536,
+ "seed": 1247,
+ "split_sha256": "fb1e788e88eeeb1e54dbb9e31c81c641f9b9d5733c5099b0aa053e7685ebe472",
+ "variants_sha256": "4ac3079d7404a708b929ba2867fd658b9dd112d5460c7bc006c16702c3885072",
+ "normalization": "unit rows, audio unit mean",
+ "torch": "2.8.0+cpu",
+ "sklearn": "1.6.1",
+ "fits": {
+  "logistic_regression": {
+   "filename": "logistic_regression.joblib",
+   "bytes": 186719,
+   "train_s": 0.22209229999862146,
+   "ms": 0.15006800000264775,
+   "n": 314,
+   "epoch_or_C": 1
+  },
+  "mlp": {
+   "filename": "mlp.pt",
+   "bytes": 1715813,
+   "train_s": 4.885685499997635,
+   "ms": 0.23898100000224076,
+   "n": 314,
+   "epoch_or_C": 8
+  },
+  "logistic_regression_aug": {
+   "filename": "logistic_regression_aug.joblib",
+   "bytes": 186719,
+   "train_s": 0.22767459999886341,
+   "ms": 0.13559499999246327,
+   "n": 374,
+   "epoch_or_C": 1
+  },
+  "mlp_aug": {
+   "filename": "mlp_aug.pt",
+   "bytes": 1715861,
+   "train_s": 0.680967000000237,
+   "ms": 0.1661969999986468,
+   "n": 374,
+   "epoch_or_C": 8
+  }
+ },
+ "nearest_batch_ms_each": 0.028396449695009263,
+ "selected": "mlp.pt",
+ "supported": [
+  "Anaxyrus americanus",
+  "Bubo virginianus",
+  "Canis latrans",
+  "Cardinalis cardinalis",
+  "Corvus brachyrhynchos",
+  "Cyanocitta cristata",
+  "Lithobates catesbeianus",
+  "Pseudacris crucifer",
+  "Pterophylla camellifolia",
+  "Sciurus carolinensis",
+  "Strix varia",
+  "Tamiasciurus hudsonicus",
+  "Turdus migratorius",
+  "Vulpes vulpes",
+  "Zenaida macroura"
+ ],
+ "activity_train_s": 0.017913399999088142,
+ "activity_bytes": 13167,
+ "metrics": {
+  "validation_clean_all": {
+   "native": 0.8550216450216451,
+   "restricted": 0.9297306397306397,
+   "nearest": 0.8527139527139528,
+   "logistic_regression": 0.9440115440115441,
+   "mlp": 0.9677489177489178,
+   "logistic_regression_aug": 0.9440115440115441,
+   "mlp_aug": 0.9677489177489178
+  },
+  "validation_degraded_all": {
+   "native": 0.8140981240981241,
+   "restricted": 0.9130399230399232,
+   "nearest": 0.7995430495430494,
+   "logistic_regression": 0.8617822917822919,
+   "mlp": 0.876820586820587,
+   "logistic_regression_aug": 0.8539393939393939,
+   "mlp_aug": 0.8405002405002405
+  },
+  "test_clean_all": {
+   "native": 0.8330680430680429,
+   "restricted": 0.8865593665593665,
+   "nearest": 0.7794301994301995,
+   "logistic_regression": 0.8668823768823769,
+   "mlp": 0.7976911976911977,
+   "logistic_regression_aug": 0.8814566914566914,
+   "mlp_aug": 0.8383830983830983
+  },
+  "test_degraded_all": {
+   "native": 0.7987542087542088,
+   "restricted": 0.8628715728715729,
+   "nearest": 0.6429677729677729,
+   "logistic_regression": 0.8377322677322677,
+   "mlp": 0.7545095645095645,
+   "logistic_regression_aug": 0.8506952306952307,
+   "mlp_aug": 0.8010822510822511
+  }
+ }
+}

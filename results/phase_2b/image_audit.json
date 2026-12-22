@@ -1,0 +1,63 @@
+{
+ "summary": {
+  "replay_hits": 10,
+  "clean_processed": 941,
+  "clean_vectors": 913,
+  "clean_hits": 0,
+  "clean_missed_boxes": 11,
+  "clean_no_detection": 9,
+  "aug_processed": 362,
+  "aug_vectors": 371,
+  "aug_hits": 0,
+  "aug_missed_boxes": 42,
+  "aug_no_detection": 23
+ },
+ "splits": {
+  "Canis familiaris": {
+   "train": 98,
+   "test": 13,
+   "validation": 21
+  },
+  "Procyon lotor": {
+   "train": 98,
+   "test": 21,
+   "validation": 21
+  },
+  "Didelphis virginiana": {
+   "train": 98,
+   "test": 21,
+   "validation": 21
+  },
+  "Felis catus": {
+   "train": 97,
+   "validation": 21,
+   "test": 21
+  },
+  "Lynx rufus": {
+   "train": 98,
+   "validation": 21,
+   "test": 21
+  },
+  "empty": {
+   "validation": 55,
+   "test": 55
+  },
+  "Canis latrans": {
+   "train": 98,
+   "validation": 21,
+   "test": 21
+  },
+  "rabbit": {
+   "unknown_test": 40
+  },
+  "skunk": {
+   "unknown_validation": 11
+  },
+  "Bison bison": {
+   "unknown_validation": 76
+  },
+  "Equus quagga": {
+   "unknown_test": 77
+  }
+ }
+}

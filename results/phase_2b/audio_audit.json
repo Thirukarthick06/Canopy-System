@@ -1,0 +1,162 @@
+{
+ "summary": {
+  "replay_hits": 10,
+  "clean_processed": 670,
+  "clean_vectors": 2220,
+  "clean_hits": 72,
+  "clean_missed_boxes": 0,
+  "aug_processed": 199,
+  "aug_vectors": 871,
+  "aug_hits": 0,
+  "aug_missed_boxes": 0
+ },
+ "splits": {
+  "Zenaida macroura": {
+   "validation": 4,
+   "train": 19,
+   "test": 4
+  },
+  "washing_machine": {
+   "train": 14,
+   "validation": 3,
+   "test": 3
+  },
+  "crackling_fire": {
+   "train": 18,
+   "test": 4,
+   "validation": 4
+  },
+  "Mimus polyglottos": {
+   "unknown_validation": 28
+  },
+  "rain": {
+   "train": 23,
+   "validation": 5,
+   "test": 5
+  },
+  "Anaxyrus americanus": {
+   "train": 20,
+   "test": 4,
+   "validation": 4
+  },
+  "wind": {
+   "train": 16,
+   "validation": 4,
+   "test": 4
+  },
+  "Turdus migratorius": {
+   "train": 17,
+   "validation": 4,
+   "test": 4
+  },
+  "Corvus brachyrhynchos": {
+   "train": 19,
+   "validation": 4,
+   "test": 4
+  },
+  "Canis latrans": {
+   "train": 28,
+   "test": 6,
+   "validation": 6
+  },
+  "Strix varia": {
+   "train": 22,
+   "validation": 4,
+   "test": 4
+  },
+  "Cardinalis cardinalis": {
+   "train": 22,
+   "validation": 5,
+   "test": 5
+  },
+  "thunderstorm": {
+   "train": 14,
+   "validation": 3,
+   "test": 3
+  },
+  "Bubo virginianus": {
+   "train": 28,
+   "test": 6,
+   "validation": 6
+  },
+  "Lithobates catesbeianus": {
+   "validation": 4,
+   "train": 20,
+   "test": 4
+  },
+  "Pterophylla camellifolia": {
+   "test": 3,
+   "train": 15,
+   "validation": 3
+  },
+  "Canis lupus": {
+   "reserve": 11
+  },
+  "Microcentrum rhombifolium": {
+   "reserve": 10
+  },
+  "Cervus elaphus": {
+   "reserve": 6
+  },
+  "Tamiasciurus hudsonicus": {
+   "train": 18,
+   "validation": 4,
+   "test": 4
+  },
+  "Cyanocitta stelleri": {
+   "unknown_test": 28
+  },
+  "vacuum_cleaner": {
+   "train": 17,
+   "validation": 4,
+   "test": 4
+  },
+  "Vulpes vulpes": {
+   "train": 25,
+   "test": 6,
+   "validation": 6
+  },
+  "Cyanocitta cristata": {
+   "train": 18,
+   "test": 4,
+   "validation": 4
+  },
+  "train": {
+   "validation": 3,
+   "train": 16,
+   "test": 3
+  },
+  "engine": {
+   "train": 20,
+   "validation": 4,
+   "test": 4
+  },
+  "Pseudacris crucifer": {
+   "train": 15,
+   "validation": 4,
+   "test": 4
+  },
+  "Anaxyrus fowleri": {
+   "unknown_test": 6
+  },
+  "sea_waves": {
+   "test": 3,
+   "train": 16,
+   "validation": 3
+  },
+  "Sciurus carolinensis": {
+   "train": 28,
+   "validation": 6,
+   "test": 6
+  },
+  "Poecile atricapillus": {
+   "reserve": 5
+  },
+  "Zalophus californianus": {
+   "reserve": 5
+  },
+  "Alouatta palliata": {
+   "reserve": 6
+  }
+ }
+}

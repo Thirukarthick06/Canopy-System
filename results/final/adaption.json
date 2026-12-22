@@ -1,0 +1,14 @@
+{
+  "provider": "Adaption Adaptive Data",
+  "estimate": 1.0,
+  "sdk": "0.21.0",
+  "sha256": "241c866ffeab4a738c1ec2500203ee9e360d9e4cda67a792d0ae7a4f2151a22d",
+  "notes": {
+    "conflict": "Conflicting modalities at a verified site and time propose different taxa. Identity remains uncertain. Revisit under comparable conditions for direct visual confirmation or high-resolution photographic review. Check synchronization and consider co-occurrence. Withhold definitive classification and avoid finalizing records until field evidence reconciles the discrepancy.",
+    "uncertain": "Observation remains unverified. Do not infer absence or confirm presence. Return during peak activity hours to seek corroborating physical signs or deploy a camera trap. Document findings neutrally with photographs. Maintain provisional status until sufficient data is collected.",
+    "cluster": "Unfamiliar observations share overlapping features, suggesting a possible cluster. Revisit the vicinity under comparable conditions to document context and record detailed visual logs without interaction. Check for shared noise or habitat effects. Compare entries against established references for consistency. Avoid definitive conclusions or asserting causality until further review confirms patterns.",
+    "bias": "Declining detections and reliability suggest possible case bias. Recommend re-surveying a random subset of locations using consistent protocols, while also checking sensor uptime and site conditions for obstructions. This may help distinguish sampling artifacts from actual trends, though the root cause remains uncertain pending further analysis.",
+    "environment": "Activity evidence and species similarity remain weak. Recommend revisiting the location during quieter, varying conditions to inspect for masked calls and search for fresh signs. Increase observation frequency cautiously, treating findings as preliminary without confirming identification based on current data.",
+    "loss": "The occupancy model suggests local loss, yet detection uncertainty persists. Conduct targeted resurveys during peak activity using multiple detection methods at historical detection areas. Document search effort thoroughly. Avoid confirming absence without further evidence, as field conditions may influence detectability. Status remains unconfirmed until onsite data validates predictions."
+  }
+}
