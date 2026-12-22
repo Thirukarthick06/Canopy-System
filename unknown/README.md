@@ -1,5 +1,10 @@
 # Unknown Species Detection Module
 
+Current implementation · [training/discover.py](../training/discover.py) · [Final documentation](../docs/README.md)
+
+### Archived planning notes
+
+
 > **Novelty scoring, clustering, and detection of unknown species**
 
 ---

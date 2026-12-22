@@ -1,5 +1,10 @@
 # Image Module
 
+Current implementation · [backend/image/speciesnet_inference.py](../backend/image/speciesnet_inference.py) · [Final documentation](../docs/README.md)
+
+### Archived planning notes
+
+
 > **Species classification from field-captured images**
 
 ---

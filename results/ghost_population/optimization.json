@@ -1,0 +1,117 @@
+{
+  "optimized": {
+    "sites": [
+      "SITE-002",
+      "SITE-004",
+      "SITE-009",
+      "SITE-015",
+      "SITE-018",
+      "SITE-023",
+      "SITE-026",
+      "SITE-031",
+      "SITE-040",
+      "SITE-041",
+      "SITE-047",
+      "SITE-055",
+      "SITE-062",
+      "SITE-064",
+      "SITE-068",
+      "SITE-077",
+      "SITE-080",
+      "SITE-081",
+      "SITE-084",
+      "SITE-088",
+      "SITE-096",
+      "SITE-099",
+      "SITE-105",
+      "SITE-114",
+      "SITE-115"
+    ],
+    "total": 10.456919077926708,
+    "cost": 30,
+    "regions": {
+      "NORTH": 11,
+      "SOUTH": 8,
+      "CENTRAL": 6
+    }
+  },
+  "greedy": {
+    "sites": [
+      "SITE-114",
+      "SITE-062",
+      "SITE-084",
+      "SITE-041",
+      "SITE-099",
+      "SITE-096",
+      "SITE-105",
+      "SITE-040",
+      "SITE-081",
+      "SITE-004",
+      "SITE-088",
+      "SITE-080",
+      "SITE-002",
+      "SITE-077",
+      "SITE-023",
+      "SITE-015",
+      "SITE-009",
+      "SITE-031",
+      "SITE-026",
+      "SITE-047",
+      "SITE-064",
+      "SITE-115",
+      "SITE-055",
+      "SITE-018",
+      "SITE-068"
+    ],
+    "total": 10.456919077926706,
+    "cost": 30,
+    "regions": {
+      "NORTH": 11,
+      "SOUTH": 8,
+      "CENTRAL": 6
+    }
+  },
+  "sensitivity": {
+    "sites": [
+      "SITE-002",
+      "SITE-004",
+      "SITE-009",
+      "SITE-015",
+      "SITE-018",
+      "SITE-023",
+      "SITE-026",
+      "SITE-031",
+      "SITE-040",
+      "SITE-041",
+      "SITE-047",
+      "SITE-055",
+      "SITE-062",
+      "SITE-064",
+      "SITE-077",
+      "SITE-080",
+      "SITE-081",
+      "SITE-084",
+      "SITE-088",
+      "SITE-096",
+      "SITE-099",
+      "SITE-105",
+      "SITE-107",
+      "SITE-114",
+      "SITE-115"
+    ],
+    "total": 10.843525881731125,
+    "cost": 30,
+    "regions": {
+      "NORTH": 12,
+      "SOUTH": 7,
+      "CENTRAL": 6
+    }
+  },
+  "weights": {
+    "risk": 0.4,
+    "uncertainty": 0.2,
+    "disagreement": 0.15,
+    "information": 0.15,
+    "weak": 0.1
+  }
+}

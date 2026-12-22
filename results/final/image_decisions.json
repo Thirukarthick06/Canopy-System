@@ -1,0 +1,5484 @@
+[
+ {
+  "id": "image-5a197bb6-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.5919772372101565,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9059692025184631,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6533,
+  "factors": {
+   "distance": 0.2033,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6981186866760254,
+   -0.5180203318595886
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59f2c281-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7131999215793905,
+  "threshold": 0.5229606628417969,
+  "quality": 0.9059152603149414,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1429,
+  "factors": {
+   "distance": 0.1429,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a2178dd-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.47398346131760244,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9136735796928406,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2643,
+  "factors": {
+   "distance": 0.2643,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5879d229-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7864233594969448,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8685361742973328,
+  "reasons": [],
+  "external": null,
+  "priority": 0.102,
+  "factors": {
+   "distance": 0.102,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5954a9a5-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7832191066602892,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9677472710609436,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1154,
+  "factors": {
+   "distance": 0.1154,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5979bc06-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.622351786974707,
+  "threshold": 0.44178736209869385,
+  "quality": 0.5356773734092712,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1113,
+  "factors": {
+   "distance": 0.1113,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59b7a772-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.8210684901260858,
+  "threshold": 0.44178736209869385,
+  "quality": 0.846742570400238,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0833,
+  "factors": {
+   "distance": 0.0833,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59c66bba-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7310687515315588,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7957870364189148,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1177,
+  "factors": {
+   "distance": 0.1177,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5989429a-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.720122531945471,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7800206542015076,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1201,
+  "factors": {
+   "distance": 0.1201,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a096a7f-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7277737986361638,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8814630508422852,
+  "reasons": [],
+  "external": null,
+  "priority": 0.132,
+  "factors": {
+   "distance": 0.132,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59d5b6c4-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.6158806706967723,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8107598423957825,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1713,
+  "factors": {
+   "distance": 0.1713,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598dea4d-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7716970793772387,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9127231240272522,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1146,
+  "factors": {
+   "distance": 0.1146,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598dea4d-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 1,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.640425025108148,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8714417815208435,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1723,
+  "factors": {
+   "distance": 0.1723,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59ef8e1c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.6386499486628735,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8652406930923462,
+  "reasons": [],
+  "external": null,
+  "priority": 0.172,
+  "factors": {
+   "distance": 0.172,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e77ce8-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.48738748748807226,
+  "threshold": 0.6353135108947754,
+  "quality": 0.705625593662262,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6489,
+  "factors": {
+   "distance": 0.1989,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6224180459976196,
+   -0.4411875605583191
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59af96c9-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.4071866933593903,
+  "threshold": 0.6353135108947754,
+  "quality": 0.46356645226478577,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6011,
+  "factors": {
+   "distance": 0.1511,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.7123867869377136,
+   -0.41771483421325684
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5965a924-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.7875237342883983,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7716755867004395,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0902,
+  "factors": {
+   "distance": 0.0902,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a063021-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8255519751491357,
+  "threshold": 0.5692041516304016,
+  "quality": 0.6834918260574341,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0656,
+  "factors": {
+   "distance": 0.0656,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5979bda4-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7557322615874545,
+  "threshold": 0.5229606628417969,
+  "quality": 0.9311290383338928,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1251,
+  "factors": {
+   "distance": 0.1251,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598306c3-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8498756594455981,
+  "threshold": 0.5692041516304016,
+  "quality": 0.8085203766822815,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0668,
+  "factors": {
+   "distance": 0.0668,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59216664-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.6929838897875239,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7170091271400452,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1211,
+  "factors": {
+   "distance": 0.1211,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59df5c97-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.5852890674700411,
+  "threshold": 0.524249255657196,
+  "quality": 0.5357943177223206,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1222,
+  "factors": {
+   "distance": 0.1222,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a1fe7b0-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.6678280869930717,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9211307168006897,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1683,
+  "factors": {
+   "distance": 0.1683,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-597513f4-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7506106865599964,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8360514044761658,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1147,
+  "factors": {
+   "distance": 0.1147,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59aadc98-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.6982445233080221,
+  "threshold": 0.37355682253837585,
+  "quality": 0.830857515335083,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1379,
+  "factors": {
+   "distance": 0.1379,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a015eaf-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7417137432242346,
+  "threshold": 0.5229606628417969,
+  "quality": 0.9142369031906128,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1299,
+  "factors": {
+   "distance": 0.1299,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-599be70f-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8951883165250899,
+  "threshold": 0.5692041516304016,
+  "quality": 0.737946093082428,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0425,
+  "factors": {
+   "distance": 0.0425,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-597b4a2c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.8025437471668235,
+  "threshold": 0.44178736209869385,
+  "quality": 0.882064700126648,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0958,
+  "factors": {
+   "distance": 0.0958,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5968c150-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.5520605492703945,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8217987418174744,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2025,
+  "factors": {
+   "distance": 0.2025,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-599fc05f-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.5365936253004735,
+  "threshold": 0.37355682253837585,
+  "quality": 0.7444859147071838,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1897,
+  "factors": {
+   "distance": 0.1897,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598f78df-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.8325649501513079,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8500256538391113,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0783,
+  "factors": {
+   "distance": 0.0783,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598ad0d0-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "uncertain",
+  "reason": "unmatched or undetected"
+ },
+ {
+  "id": "image-59ffbaee-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.8394207177032854,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8742866516113281,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0772,
+  "factors": {
+   "distance": 0.0772,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e77baf-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.6228999922848382,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7869903445243835,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1632,
+  "factors": {
+   "distance": 0.1632,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a015cdb-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.6654548907162686,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7680410146713257,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1413,
+  "factors": {
+   "distance": 0.1413,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59f6004b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.861256874350781,
+  "threshold": 0.6353135108947754,
+  "quality": 0.8811752796173096,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0672,
+  "factors": {
+   "distance": 0.0672,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-58d15e79-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.8432507289067617,
+  "threshold": 0.6353135108947754,
+  "quality": 0.846196174621582,
+  "reasons": [],
+  "external": null,
+  "priority": 0.073,
+  "factors": {
+   "distance": 0.073,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5880943b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8508328980098856,
+  "threshold": 0.5692041516304016,
+  "quality": 0.8090938925743103,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0664,
+  "factors": {
+   "distance": 0.0664,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a096c58-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.4323226645559902,
+  "threshold": 0.6353135108947754,
+  "quality": 0.7151919603347778,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Cervus elaphus",
+  "priority": 0.6733,
+  "factors": {
+   "distance": 0.2233,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6162087321281433,
+   -0.5107491612434387
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-596eedfc-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7332706603615438,
+  "threshold": 0.5229606628417969,
+  "quality": 0.8884075284004211,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1303,
+  "factors": {
+   "distance": 0.1303,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59ccd0c3-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.50374082069002,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9043809175491333,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2468,
+  "factors": {
+   "distance": 0.2468,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-599a5a4c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.7744952278366228,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7855836153030396,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0974,
+  "factors": {
+   "distance": 0.0974,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59aadbb1-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.3415895666235138,
+  "threshold": 0.6353135108947754,
+  "quality": 0.7177072763442993,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7099,
+  "factors": {
+   "distance": 0.2599,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5436418652534485,
+   -0.14728116989135742
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5858c152-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.7139533821750077,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7380900979042053,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1161,
+  "factors": {
+   "distance": 0.1161,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59279d23-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8271784159624632,
+  "threshold": 0.5692041516304016,
+  "quality": 0.8330859541893005,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0792,
+  "factors": {
+   "distance": 0.0792,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598acfcc-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.6388071842545444,
+  "threshold": 0.524249255657196,
+  "quality": 0.7807285189628601,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1551,
+  "factors": {
+   "distance": 0.1551,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a2af3d6-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "uncertain",
+  "closest": "Canis latrans",
+  "similarity": 0.5872026456211731,
+  "threshold": 0.37355682253837585,
+  "quality": 0.6182090044021606,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.34040000000000004,
+  "factors": {
+   "distance": 0.1404,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-595f798e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7965237791126935,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9545830488204956,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1068,
+  "factors": {
+   "distance": 0.1068,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59b4849f-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.7255651859474594,
+  "threshold": 0.524249255657196,
+  "quality": 0.798841118812561,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1206,
+  "factors": {
+   "distance": 0.1206,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a2af6f8-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.873321158436892,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7833647727966309,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0546,
+  "factors": {
+   "distance": 0.0546,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a0494d5-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7806320109059176,
+  "threshold": 0.5229606628417969,
+  "quality": 0.9178500771522522,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1107,
+  "factors": {
+   "distance": 0.1107,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59bca4ee-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.45360162296678985,
+  "threshold": 0.44178736209869385,
+  "quality": 0.639079213142395,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1921,
+  "factors": {
+   "distance": 0.1921,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59f46218-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.7585033605095565,
+  "threshold": 0.6353135108947754,
+  "quality": 0.8556903004646301,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1137,
+  "factors": {
+   "distance": 0.1137,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59531ca5-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.8039630668865329,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9738993048667908,
+  "reasons": [],
+  "external": null,
+  "priority": 0.105,
+  "factors": {
+   "distance": 0.105,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e91976-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.8329580738147844,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9061512351036072,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0833,
+  "factors": {
+   "distance": 0.0833,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59d41961-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7895942950663708,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9010188579559326,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1043,
+  "factors": {
+   "distance": 0.1043,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-594b5eb9-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7382738508729566,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9567226767539978,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1377,
+  "factors": {
+   "distance": 0.1377,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-595dee37-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.720706100996638,
+  "threshold": 0.44178736209869385,
+  "quality": 0.879808783531189,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1351,
+  "factors": {
+   "distance": 0.1351,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59ccd210-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8552935442478697,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7766399383544922,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0618,
+  "factors": {
+   "distance": 0.0618,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a17dcd2-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.7609945049971585,
+  "threshold": 0.524249255657196,
+  "quality": 0.8685522079467773,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1142,
+  "factors": {
+   "distance": 0.1142,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a0630b4-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.8047395834388462,
+  "threshold": 0.6353135108947754,
+  "quality": 0.8226907849311829,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0884,
+  "factors": {
+   "distance": 0.0884,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598494de-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "uncertain",
+  "reason": "unmatched or undetected"
+ },
+ {
+  "id": "image-5a164198-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7100209807636338,
+  "threshold": 0.5229606628417969,
+  "quality": 0.748256504535675,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1193,
+  "factors": {
+   "distance": 0.1193,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59c80583-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8969378325176094,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7838520407676697,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0444,
+  "factors": {
+   "distance": 0.0444,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59ccd12d-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7354085328441621,
+  "threshold": 0.5229606628417969,
+  "quality": 0.9499088525772095,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1382,
+  "factors": {
+   "distance": 0.1382,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59edf265-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.28662307602275755,
+  "threshold": 0.6353135108947754,
+  "quality": 0.49484992027282715,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.8442000000000001,
+  "factors": {
+   "distance": 0.1942,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5228394269943237,
+   -0.2373143881559372
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5987b47e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.5272087480906897,
+  "threshold": 0.6353135108947754,
+  "quality": 0.7953757643699646,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6568,
+  "factors": {
+   "distance": 0.2068,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6170374155044556,
+   -0.4789446294307709
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59bca497-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.7389622047635209,
+  "threshold": 0.524249255657196,
+  "quality": 0.8723876476287842,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1252,
+  "factors": {
+   "distance": 0.1252,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598dea58-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.7253965952621093,
+  "threshold": 0.524249255657196,
+  "quality": 0.8938218951225281,
+  "reasons": [],
+  "external": null,
+  "priority": 0.135,
+  "factors": {
+   "distance": 0.135,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e77f4b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.7668871813598369,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9350841045379639,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1199,
+  "factors": {
+   "distance": 0.1199,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e77f4b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 1,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.8507350192040585,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9063830375671387,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0744,
+  "factors": {
+   "distance": 0.0744,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e10231-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.833518444820202,
+  "threshold": 0.37355682253837585,
+  "quality": 0.962661623954773,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0881,
+  "factors": {
+   "distance": 0.0881,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e10231-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 1,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7833994947140567,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9373593330383301,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1117,
+  "factors": {
+   "distance": 0.1117,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59edf0dd-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.608347523292158,
+  "threshold": 0.524249255657196,
+  "quality": 0.9716097116470337,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2093,
+  "factors": {
+   "distance": 0.2093,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a263a9c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7686549452541556,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8642526865005493,
+  "reasons": [],
+  "external": null,
+  "priority": 0.11,
+  "factors": {
+   "distance": 0.11,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5965abe2-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.7750578439924327,
+  "threshold": 0.5692041516304016,
+  "quality": 0.796969473361969,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0986,
+  "factors": {
+   "distance": 0.0986,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-599fbf7b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.61109457931232,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8588038682937622,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1837,
+  "factors": {
+   "distance": 0.1837,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5979bcde-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.549680686191972,
+  "threshold": 0.6353135108947754,
+  "quality": 0.864263117313385,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6641,
+  "factors": {
+   "distance": 0.2141,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6338885426521301,
+   -0.5235341787338257
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59edf1eb-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8388129455658129,
+  "threshold": 0.5692041516304016,
+  "quality": 0.8069438338279724,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0715,
+  "factors": {
+   "distance": 0.0715,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59a49b13-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "unfamiliar",
+  "closest": "Felis catus",
+  "similarity": 0.4500016161826831,
+  "threshold": 0.524249255657196,
+  "quality": 0.7201226353645325,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6678,
+  "factors": {
+   "distance": 0.2178,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5619707703590393,
+   -0.3662402033805847
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59973f7e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "uncertain",
+  "closest": "Procyon lotor",
+  "similarity": 0.5092028440962744,
+  "threshold": 0.6353135108947754,
+  "quality": 0.3084857165813446,
+  "reasons": [
+   "Weak localization"
+  ],
+  "external": null,
+  "priority": 0.0833,
+  "factors": {
+   "distance": 0.0833,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59a30a50-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.659966896155584,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9420431852340698,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1762,
+  "factors": {
+   "distance": 0.1762,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e77d8c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 1,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.6517524067585341,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8692238330841064,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1665,
+  "factors": {
+   "distance": 0.1665,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e77d8c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7921082110675459,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8910730481147766,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1019,
+  "factors": {
+   "distance": 0.1019,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59c668f6-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7580127819839592,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8626692295074463,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1148,
+  "factors": {
+   "distance": 0.1148,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59d41937-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.7814459254209707,
+  "threshold": 0.524249255657196,
+  "quality": 0.9299114942550659,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1118,
+  "factors": {
+   "distance": 0.1118,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59a94d13-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.8665025629929355,
+  "threshold": 0.6353135108947754,
+  "quality": 0.935013473033905,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0687,
+  "factors": {
+   "distance": 0.0687,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-599d7e89-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.6116796587709263,
+  "threshold": 0.6353135108947754,
+  "quality": 0.8055756092071533,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6221000000000001,
+  "factors": {
+   "distance": 0.1721,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5858793258666992,
+   -0.3955250680446625
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5957c183-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.8163512111558731,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9514619708061218,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0961,
+  "factors": {
+   "distance": 0.0961,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a130b89-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.8619351736484802,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8741522431373596,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0664,
+  "factors": {
+   "distance": 0.0664,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a27da84-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.5253064836016528,
+  "threshold": 0.37355682253837585,
+  "quality": 0.6569461822509766,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1715,
+  "factors": {
+   "distance": 0.1715,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-599a5ceb-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.4861671762551432,
+  "threshold": 0.5692041516304016,
+  "quality": 0.9244104623794556,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7112,
+  "factors": {
+   "distance": 0.2612,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.670496940612793,
+   -0.427034854888916
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5a2c856e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "uncertain",
+  "reason": "unmatched or undetected"
+ },
+ {
+  "id": "image-5968c008-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.7290792480355965,
+  "threshold": 0.524249255657196,
+  "quality": 0.888029158115387,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1323,
+  "factors": {
+   "distance": 0.1323,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59c99c98-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.8533545489053918,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8775295615196228,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0708,
+  "factors": {
+   "distance": 0.0708,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5998cc54-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.7860091192708363,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7453203201293945,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0877,
+  "factors": {
+   "distance": 0.0877,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59f463cf-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.7347320934545862,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8678784966468811,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1266,
+  "factors": {
+   "distance": 0.1266,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598494df-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.6903138981710829,
+  "threshold": 0.524249255657196,
+  "quality": 0.9684940576553345,
+  "reasons": [],
+  "external": null,
+  "priority": 0.165,
+  "factors": {
+   "distance": 0.165,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-597cd537-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7978041912679577,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8587120771408081,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0955,
+  "factors": {
+   "distance": 0.0955,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59782ff2-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.6291807978303678,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8152872323989868,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1663,
+  "factors": {
+   "distance": 0.1663,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598f78ea-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7377012169946437,
+  "threshold": 0.5229606628417969,
+  "quality": 0.7583650946617126,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1094,
+  "factors": {
+   "distance": 0.1094,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-599420c6-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.5574561683313753,
+  "threshold": 0.524249255657196,
+  "quality": 0.9474439024925232,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2306,
+  "factors": {
+   "distance": 0.2306,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-596d64ca-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.7913119462239054,
+  "threshold": 0.5229606628417969,
+  "quality": 0.8659186363220215,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0994,
+  "factors": {
+   "distance": 0.0994,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59d750a4-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.4485733417358617,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8652715682983398,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2624,
+  "factors": {
+   "distance": 0.2624,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-598acf05-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "unfamiliar",
+  "closest": "Felis catus",
+  "similarity": 0.40566339135388063,
+  "threshold": 0.524249255657196,
+  "quality": 0.6057835221290588,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.8480000000000001,
+  "factors": {
+   "distance": 0.198,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.4576176702976227,
+   -0.30940529704093933
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-598de934-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.700619210271846,
+  "threshold": 0.5692041516304016,
+  "quality": 0.6941164135932922,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1143,
+  "factors": {
+   "distance": 0.1143,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a04935a-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.7695496422599993,
+  "threshold": 0.6353135108947754,
+  "quality": 0.8479782342910767,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1075,
+  "factors": {
+   "distance": 0.1075,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a1b1344-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.6065754993477728,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9357655644416809,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6525000000000001,
+  "factors": {
+   "distance": 0.2025,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.650337278842926,
+   -0.49827906489372253
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59641fe8-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8173645150255153,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7060137391090393,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0709,
+  "factors": {
+   "distance": 0.0709,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a24a83b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8517336703457377,
+  "threshold": 0.5692041516304016,
+  "quality": 0.8902137279510498,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0726,
+  "factors": {
+   "distance": 0.0726,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59adfcf3-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.6375448931095444,
+  "threshold": 0.524249255657196,
+  "quality": 0.8262311220169067,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1647,
+  "factors": {
+   "distance": 0.1647,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a217764-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "known",
+  "closest": "Procyon lotor",
+  "similarity": 0.8285991295445474,
+  "threshold": 0.6353135108947754,
+  "quality": 0.8637309670448303,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0814,
+  "factors": {
+   "distance": 0.0814,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59b939a7-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8728437126658053,
+  "threshold": 0.5692041516304016,
+  "quality": 0.8183526992797852,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0572,
+  "factors": {
+   "distance": 0.0572,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a116b39-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.8013438922086513,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8893311023712158,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0972,
+  "factors": {
+   "distance": 0.0972,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59da8c0e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.845313021918648,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8630891442298889,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0734,
+  "factors": {
+   "distance": 0.0734,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59af9721-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis latrans",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.6914245239688636,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8824769854545593,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1498,
+  "factors": {
+   "distance": 0.1498,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5973868e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Felis catus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.7339282568654619,
+  "threshold": 0.524249255657196,
+  "quality": 0.8692372441291809,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1272,
+  "factors": {
+   "distance": 0.1272,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59b131bb-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Procyon lotor",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.5744673449699953,
+  "threshold": 0.6353135108947754,
+  "quality": 0.7002838253974915,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6139,
+  "factors": {
+   "distance": 0.1639,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6614274978637695,
+   -0.4111969769001007
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5874d467-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Didelphis virginiana",
+  "state": "known",
+  "closest": "Didelphis virginiana",
+  "similarity": 0.8395393077830754,
+  "threshold": 0.5692041516304016,
+  "quality": 0.7378524541854858,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0651,
+  "factors": {
+   "distance": 0.0651,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a14a607-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.5781726480078645,
+  "threshold": 0.44178736209869385,
+  "quality": 0.772553563117981,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1792,
+  "factors": {
+   "distance": 0.1792,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59b93a98-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Lynx rufus",
+  "state": "known",
+  "closest": "Felis catus",
+  "similarity": 0.5387606018244726,
+  "threshold": 0.524249255657196,
+  "quality": 0.7263818383216858,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1843,
+  "factors": {
+   "distance": 0.1843,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a17dfcb-23d2-11e8-a6a3-ec086b02610b",
+  "crop": 0,
+  "status": "known",
+  "truth": "Canis familiaris",
+  "state": "known",
+  "closest": "Canis familiaris",
+  "similarity": 0.6804482681694874,
+  "threshold": 0.5229606628417969,
+  "quality": 0.8943268060684204,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1572,
+  "factors": {
+   "distance": 0.1572,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a062ebb-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.4892501790738505,
+  "threshold": 0.44178736209869385,
+  "quality": 0.707314670085907,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1987,
+  "factors": {
+   "distance": 0.1987,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-596a4dde-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.40703704458571627,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8271759748458862,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.9198,
+  "factors": {
+   "distance": 0.2698,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5950071215629578,
+   0.4657590091228485
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5a1cb0f7-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.2871891242134269,
+  "threshold": 0.37355682253837585,
+  "quality": 0.7443554401397705,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.9418,
+  "factors": {
+   "distance": 0.2918,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.45851027965545654,
+   0.4882833957672119
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59e10472-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7822217372235243,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9727092385292053,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1165,
+  "factors": {
+   "distance": 0.1165,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59f460ee-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.4636590046628006,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8156842589378357,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2406,
+  "factors": {
+   "distance": 0.2406,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5971fad9-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.3985791096616079,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9497976303100586,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.9642,
+  "factors": {
+   "distance": 0.3142,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6129088401794434,
+   0.24597938358783722
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5a1b1699-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.45408334901032127,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9731301665306091,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2922,
+  "factors": {
+   "distance": 0.2922,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59be3fe2-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.48067660842967014,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7958763241767883,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2273,
+  "factors": {
+   "distance": 0.2273,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59edf26d-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "uncertain",
+  "closest": "Canis latrans",
+  "similarity": 0.39927302446970325,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8405485153198242,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.4777,
+  "factors": {
+   "distance": 0.2777,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59ccd30e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.39029152199780937,
+  "threshold": 0.6353135108947754,
+  "quality": 0.7623569369316101,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7056,
+  "factors": {
+   "distance": 0.2556,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6995579600334167,
+   0.18641448020935059
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5a197c47-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.3249840716990391,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7662732005119324,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Lepus californicus",
+  "priority": 0.7344999999999999,
+  "factors": {
+   "distance": 0.2845,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.577660858631134,
+   0.39433926343917847
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5a0e346c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.4797511055899505,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9573267102241516,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2739,
+  "factors": {
+   "distance": 0.2739,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59c177d6-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.782016447160412,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8982353210449219,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1077,
+  "factors": {
+   "distance": 0.1077,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59b48566-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.4590817094706737,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8134098649024963,
+  "reasons": [],
+  "external": null,
+  "priority": 0.242,
+  "factors": {
+   "distance": 0.242,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59ac6a1b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.46630112774260285,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8156826496124268,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2394,
+  "factors": {
+   "distance": 0.2394,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59c318ea-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "uncertain",
+  "closest": "Lynx rufus",
+  "similarity": 0.45961447167800307,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7790361046791077,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.4315,
+  "factors": {
+   "distance": 0.2315,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59b61695-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.43710751971628914,
+  "threshold": 0.44178736209869385,
+  "quality": 0.898811936378479,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7283,
+  "factors": {
+   "distance": 0.2783,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6219168901443481,
+   0.4092792272567749
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59ddc027-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.37902446070832474,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8994473218917847,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Sylvilagus audubonii",
+  "priority": 0.7571999999999999,
+  "factors": {
+   "distance": 0.3072,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6291804909706116,
+   0.4600895643234253
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59ac6bb7-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.4312594078045241,
+  "threshold": 0.44178736209869385,
+  "quality": 0.840515673160553,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.9129,
+  "factors": {
+   "distance": 0.2629,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5980345010757446,
+   0.43178749084472656
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59751556-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.44506403134202804,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9668780565261841,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2951,
+  "factors": {
+   "distance": 0.2951,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59cb3811-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.499027218162545,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8113952875137329,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2236,
+  "factors": {
+   "distance": 0.2236,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-597e6253-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "uncertain",
+  "closest": "Lynx rufus",
+  "similarity": 0.4522795008030661,
+  "threshold": 0.44178736209869385,
+  "quality": 0.721439003944397,
+  "reasons": [
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.4173,
+  "factors": {
+   "distance": 0.2173,
+   "disagreement": 0.2,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59d751f6-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.3807083785933404,
+  "threshold": 0.6353135108947754,
+  "quality": 0.5006317496299744,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Sylvilagus floridanus",
+  "priority": 0.6205,
+  "factors": {
+   "distance": 0.1705,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6709463596343994,
+   0.12270740419626236
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59f12816-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.4433879229409114,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8263154625892639,
+  "reasons": [],
+  "external": null,
+  "priority": 0.253,
+  "factors": {
+   "distance": 0.253,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a1fe765-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.47793550054698175,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8082236647605896,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2321,
+  "factors": {
+   "distance": 0.2321,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59eaba5d-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.4578446769500728,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8326758146286011,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2483,
+  "factors": {
+   "distance": 0.2483,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59f94683-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.4828298180945784,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7361514568328857,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2094,
+  "factors": {
+   "distance": 0.2094,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e5de45-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.41906569525124704,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9740037322044373,
+  "reasons": [],
+  "external": null,
+  "priority": 0.3112,
+  "factors": {
+   "distance": 0.3112,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e4413e-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.36047648759013035,
+  "threshold": 0.44178736209869385,
+  "quality": 0.6433128118515015,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.6763,
+  "factors": {
+   "distance": 0.2263,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5910972952842712,
+   0.43852779269218445
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5965aa3c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.40171067681187816,
+  "threshold": 0.37355682253837585,
+  "quality": 0.977828860282898,
+  "reasons": [],
+  "external": null,
+  "priority": 0.3218,
+  "factors": {
+   "distance": 0.3218,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a0fd10c-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.5012862879403168,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9358934760093689,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2567,
+  "factors": {
+   "distance": 0.2567,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5a231089-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7971144524283239,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8793681263923645,
+  "reasons": [],
+  "external": null,
+  "priority": 0.0981,
+  "factors": {
+   "distance": 0.0981,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59d27e7f-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.33937997406947734,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7377217411994934,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Lepus",
+  "priority": 0.718,
+  "factors": {
+   "distance": 0.268,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5925208330154419,
+   0.11929357796907425
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59ec53d2-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.26923347720306434,
+  "threshold": 0.37355682253837585,
+  "quality": 0.6906979084014893,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.9276,
+  "factors": {
+   "distance": 0.2776,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.4927992522716522,
+   0.40727004408836365
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59a7bf05-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.7703549384165868,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8846678137779236,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1117,
+  "factors": {
+   "distance": 0.1117,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-59e77e5b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.5317009296115048,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7309972047805786,
+  "reasons": [],
+  "external": null,
+  "priority": 0.1883,
+  "factors": {
+   "distance": 0.1883,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-5992929d-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.3688173974209859,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9285861253738403,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": null,
+  "priority": 0.7724,
+  "factors": {
+   "distance": 0.3224,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.6138378977775574,
+   0.20716577768325806
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-5a2175b3-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.4284054711249438,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7688089609146118,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.8916999999999999,
+  "factors": {
+   "distance": 0.2417,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5977910757064819,
+   0.38170862197875977
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59baca0b-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.4319131517780558,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7426409721374512,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.8820000000000001,
+  "factors": {
+   "distance": 0.232,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.5557418465614319,
+   0.472737193107605
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-59817ce6-23d2-11e8-a6a3-ec086b02610b",
+  "crop": null,
+  "status": "held",
+  "truth": "rabbit",
+  "state": "known",
+  "closest": "Lynx rufus",
+  "similarity": 0.4654554434685224,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7272238731384277,
+  "reasons": [],
+  "external": null,
+  "priority": 0.2138,
+  "factors": {
+   "distance": 0.2138,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-339013292",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.1914780450088727,
+  "threshold": 0.44178736209869385,
+  "quality": 0.7559539675712585,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.7862,
+  "factors": {
+   "distance": 0.3362,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3503790497779846,
+   -0.11720497161149979
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-346110155",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.1725759646501261,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9392812848091125,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8775,
+  "factors": {
+   "distance": 0.4275,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3695767819881439,
+   -0.12345980852842331
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-347164916",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.15280531399917524,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9581757187843323,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0965,
+  "factors": {
+   "distance": 0.4465,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3022500276565552,
+   -0.08582757413387299
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-347604397",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.160526699181552,
+  "threshold": 0.37355682253837585,
+  "quality": 0.937955379486084,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Connochaetes taurinus",
+  "priority": 0.8831,
+  "factors": {
+   "distance": 0.4331,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.010454188100993633,
+   0.09589211642742157
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-348238385",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.17016046249150468,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9374850392341614,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8778999999999999,
+  "factors": {
+   "distance": 0.4279,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.36353445053100586,
+   -0.037642158567905426
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-351796202",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.2345229508525194,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8884749412536621,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8241,
+  "factors": {
+   "distance": 0.3741,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.30348730087280273,
+   -0.028587469831109047
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-351935348",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.16187043399049122,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9546474814414978,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8900999999999999,
+  "factors": {
+   "distance": 0.4401,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3188244104385376,
+   -0.05471602454781532
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-352949351",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.18445749408923479,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9587098360061646,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8799999999999999,
+  "factors": {
+   "distance": 0.43,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.25139081478118896,
+   0.056109219789505005
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-356180457",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.1843157973445187,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8224015831947327,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.819,
+  "factors": {
+   "distance": 0.369,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3221467137336731,
+   -0.04554499313235283
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-356675537",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.1888036545595364,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9698145389556885,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8827,
+  "factors": {
+   "distance": 0.4327,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.250484436750412,
+   0.031686924397945404
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-357267109",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.21251302990057974,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9766831398010254,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.073,
+  "factors": {
+   "distance": 0.423,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.24585112929344177,
+   -0.04578752443194389
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-357578691",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Felis catus",
+  "similarity": 0.151798725662196,
+  "threshold": 0.524249255657196,
+  "quality": 0.8665021061897278,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0542,
+  "factors": {
+   "distance": 0.4042,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.27581852674484253,
+   0.012090049684047699
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-357880127",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.19938136299116593,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9409929513931274,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8644000000000001,
+  "factors": {
+   "distance": 0.4144,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.23467178642749786,
+   -0.030048895627260208
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-361393941",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.21102532693650067,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9093253016471863,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8446,
+  "factors": {
+   "distance": 0.3946,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.21480417251586914,
+   0.06274966895580292
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-362080848",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "known",
+  "closest": "Canis latrans",
+  "similarity": 0.3754402472337406,
+  "threshold": 0.37355682253837585,
+  "quality": 0.7775824069976807,
+  "reasons": [],
+  "external": "Equus zebra",
+  "priority": 0.2671,
+  "factors": {
+   "distance": 0.2671,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-362348836",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.19256107046574428,
+  "threshold": 0.44178736209869385,
+  "quality": 0.97763592004776,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8841999999999999,
+  "factors": {
+   "distance": 0.4342,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.28889670968055725,
+   -0.055650386959314346
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-362782972",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.12760750195892256,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9087049961090088,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8859999999999999,
+  "factors": {
+   "distance": 0.436,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.22904346883296967,
+   0.10688894987106323
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-363111165",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.17965992795884936,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9152095317840576,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8629,
+  "factors": {
+   "distance": 0.4129,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3526192903518677,
+   -0.1321747899055481
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-364817280",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.202448205047015,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9469105005264282,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8654,
+  "factors": {
+   "distance": 0.4154,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3407456874847412,
+   -0.142182856798172
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-365195736",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.19023337406650512,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8937053084373474,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8480000000000001,
+  "factors": {
+   "distance": 0.398,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.272798627614975,
+   0.11894319206476212
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-368420118",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.1873375494388243,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9457697868347168,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8727,
+  "factors": {
+   "distance": 0.4227,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3434755206108093,
+   0.004137223120778799
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-369019700",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.2079142438728825,
+  "threshold": 0.37355682253837585,
+  "quality": 0.7600616216659546,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.7810999999999999,
+  "factors": {
+   "distance": 0.3311,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3016964793205261,
+   -0.13714995980262756
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-373069294",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.17294527564834977,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8910365104675293,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8553,
+  "factors": {
+   "distance": 0.4053,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.05911526829004288,
+   0.20263828337192535
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-380382698",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "uncertain",
+  "closest": "Procyon lotor",
+  "similarity": 0.14757567325346793,
+  "threshold": 0.6353135108947754,
+  "quality": 0.3588704466819763,
+  "reasons": [
+   "Weak localization"
+  ],
+  "external": null,
+  "priority": 0.1683,
+  "factors": {
+   "distance": 0.1683,
+   "disagreement": 0.0,
+   "unfamiliar": 0.0
+  }
+ },
+ {
+  "id": "image-382218839",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.160354441611453,
+  "threshold": 0.37355682253837585,
+  "quality": 0.847070038318634,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0412,
+  "factors": {
+   "distance": 0.3912,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3911804258823395,
+   -0.14308995008468628
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-382589303",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.17224938029496262,
+  "threshold": 0.6353135108947754,
+  "quality": 0.972909152507782,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8929,
+  "factors": {
+   "distance": 0.4429,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.30228152871131897,
+   -0.06713268160820007
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-382952061",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.1714346911391097,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9310606718063354,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8743000000000001,
+  "factors": {
+   "distance": 0.4243,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.35096868872642517,
+   -0.056835487484931946
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-383041641",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.2003438228557875,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9646357893943787,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8743000000000001,
+  "factors": {
+   "distance": 0.4243,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.2718648314476013,
+   -0.010621953755617142
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-389323729",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.23732300577807858,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9266917705535889,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8387,
+  "factors": {
+   "distance": 0.3887,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.2547486126422882,
+   0.037377119064331055
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-391117251",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.19098273164286533,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9597395658493042,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.877,
+  "factors": {
+   "distance": 0.427,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3383321762084961,
+   -0.02774432674050331
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-391387569",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.2230278867644998,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9507809281349182,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0563,
+  "factors": {
+   "distance": 0.4063,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.28703147172927856,
+   0.05279833450913429
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-392606498",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.1936386434524394,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9657365679740906,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8783000000000001,
+  "factors": {
+   "distance": 0.4283,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3872668743133545,
+   -0.08301051706075668
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-393197924",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.17196479751940932,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9066733717918396,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0629,
+  "factors": {
+   "distance": 0.4129,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.24177905917167664,
+   0.09483295679092407
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-393216616",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.23095679413869857,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9242628812789917,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8409,
+  "factors": {
+   "distance": 0.3909,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3322764039039612,
+   -0.08902842551469803
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-393411038",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.28267455759091553,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9601439833641052,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Tragelaphus oryx",
+  "priority": 1.0288,
+  "factors": {
+   "distance": 0.3788,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.16029033064842224,
+   0.07668516039848328
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-393908352",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.21065877549412523,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9548928141593933,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8646,
+  "factors": {
+   "distance": 0.4146,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.07246185839176178,
+   0.10278205573558807
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-393994033",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.22503173326334028,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9230315089225769,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus grevyi",
+  "priority": 0.8433999999999999,
+  "factors": {
+   "distance": 0.3934,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.05443254113197327,
+   0.171291783452034
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-394157736",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Felis catus",
+  "similarity": 0.20128691638998486,
+  "threshold": 0.524249255657196,
+  "quality": 0.9489417672157288,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8669,
+  "factors": {
+   "distance": 0.4169,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.26671212911605835,
+   -0.0031812486704438925
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-394329854",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.14818996199750822,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9201691150665283,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0811,
+  "factors": {
+   "distance": 0.4311,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.21384136378765106,
+   0.1656164824962616
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-394470837",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.2179597396321216,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9497169852256775,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8585,
+  "factors": {
+   "distance": 0.4085,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.35189568996429443,
+   -0.003533309092745185
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-394512226",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.19977193125202475,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9044198989868164,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8481000000000001,
+  "factors": {
+   "distance": 0.3981,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.11904210597276688,
+   0.007871770299971104
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-394616898",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.21251602932558472,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9631959199905396,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8672,
+  "factors": {
+   "distance": 0.4172,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3732999563217163,
+   -0.08834095299243927
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-394639811",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.19875725613831108,
+  "threshold": 0.37355682253837585,
+  "quality": 0.6960180997848511,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.7566999999999999,
+  "factors": {
+   "distance": 0.3067,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   -0.3969373404979706,
+   0.005338031332939863
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "image-394950311",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.14655166835419764,
+  "threshold": 0.44178736209869385,
+  "quality": 0.959431529045105,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.9004000000000001,
+  "factors": {
+   "distance": 0.4504,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.2914745509624481,
+   -0.0760391354560852
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-395498422",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.1122468839144355,
+  "threshold": 0.6353135108947754,
+  "quality": 0.8881603479385376,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8836999999999999,
+  "factors": {
+   "distance": 0.4337,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.16979187726974487,
+   0.07183147966861725
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-396044956",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.16386455822711482,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9163132905960083,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8714,
+  "factors": {
+   "distance": 0.4214,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.32698342204093933,
+   -0.024740654975175858
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-396469316",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.1872531292827483,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9477826356887817,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8736999999999999,
+  "factors": {
+   "distance": 0.4237,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.1131620705127716,
+   0.22653807699680328
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-399219514",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.14581467158613476,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9553398489952087,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8988,
+  "factors": {
+   "distance": 0.4488,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.31081289052963257,
+   -0.026159299537539482
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-400692054",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.22637107365432357,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9597054719924927,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8584,
+  "factors": {
+   "distance": 0.4084,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.2614138424396515,
+   0.07324707508087158
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-406271814",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.15084758674669396,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9110357761383057,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus zebra",
+  "priority": 1.0755,
+  "factors": {
+   "distance": 0.4255,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.1753006875514984,
+   0.20641274750232697
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-406487204",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.17934619933814017,
+  "threshold": 0.37355682253837585,
+  "quality": 0.457724004983902,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": null,
+  "priority": 0.6566000000000001,
+  "factors": {
+   "distance": 0.2066,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25
+  },
+  "cluster": -1,
+  "xy": [
+   -0.47404035925865173,
+   0.008120603859424591
+  ],
+  "membership": 0.0
+ },
+ {
+  "id": "image-407886315",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.27758272198975065,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8830741047859192,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus zebra",
+  "priority": 0.8009,
+  "factors": {
+   "distance": 0.3509,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.14752992987632751,
+   0.1977851837873459
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-408258924",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.1261551881877151,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9314923882484436,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0977,
+  "factors": {
+   "distance": 0.4477,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3431340456008911,
+   -0.09834206849336624
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-408472488",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.20791221881020172,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9382623434066772,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8588,
+  "factors": {
+   "distance": 0.4088,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.32445865869522095,
+   -0.11509194225072861
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-409467066",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Felis catus",
+  "similarity": 0.12972911094078865,
+  "threshold": 0.524249255657196,
+  "quality": 0.9767516851425171,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.1175,
+  "factors": {
+   "distance": 0.4675,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3258615732192993,
+   -0.05318985879421234
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-410072531",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.2094696137633707,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9674009084701538,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8706,
+  "factors": {
+   "distance": 0.4206,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.30718570947647095,
+   -0.08909640461206436
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-410988053",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.12993977413547522,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9536025524139404,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.9062999999999999,
+  "factors": {
+   "distance": 0.4563,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3524928092956543,
+   -0.09160243719816208
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-411114734",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.26572375633111994,
+  "threshold": 0.44178736209869385,
+  "quality": 0.6879479289054871,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Connochaetes taurinus",
+  "priority": 0.7278,
+  "factors": {
+   "distance": 0.2778,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.17199647426605225,
+   0.0671720951795578
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-411905758",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.12173797867625602,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9402632713317871,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.9041999999999999,
+  "factors": {
+   "distance": 0.4542,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3475838303565979,
+   0.09531055390834808
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-412124477",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.17069821532162746,
+  "threshold": 0.37355682253837585,
+  "quality": 0.6677395701408386,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.9545999999999999,
+  "factors": {
+   "distance": 0.3046,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.31897419691085815,
+   0.02270665019750595
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-412287870",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.09768490959525458,
+  "threshold": 0.44178736209869385,
+  "quality": 0.954051673412323,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.9235,
+  "factors": {
+   "distance": 0.4735,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.33361610770225525,
+   -0.007144683972001076
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-412991697",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.23508936243512146,
+  "threshold": 0.37355682253837585,
+  "quality": 0.962114155292511,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8548,
+  "factors": {
+   "distance": 0.4048,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.30392786860466003,
+   -0.0008271052502095699
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-413197326",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.11891404524328036,
+  "threshold": 0.6353135108947754,
+  "quality": 0.920048713684082,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8958999999999999,
+  "factors": {
+   "distance": 0.4459,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.29139453172683716,
+   -0.05911106988787651
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-414161999",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.16232774143285406,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9291372299194336,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Giraffa camelopardalis",
+  "priority": 0.8780999999999999,
+  "factors": {
+   "distance": 0.4281,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.1263984888792038,
+   0.012255461886525154
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-414739322",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.20864460208374583,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9632480144500732,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8692,
+  "factors": {
+   "distance": 0.4192,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.36745917797088623,
+   -0.08036741614341736
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-415729225",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.13626134026111608,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8136009573936462,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0365,
+  "factors": {
+   "distance": 0.3865,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.35296177864074707,
+   -0.1985487937927246
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-416087543",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.18655721250347812,
+  "threshold": 0.44178736209869385,
+  "quality": 0.8963254690170288,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus zebra",
+  "priority": 0.851,
+  "factors": {
+   "distance": 0.401,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.09665772318840027,
+   0.13560698926448822
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-416197111",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.20477637371467328,
+  "threshold": 0.37355682253837585,
+  "quality": 0.946010172367096,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8637999999999999,
+  "factors": {
+   "distance": 0.4138,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.3347417414188385,
+   -0.00569034181535244
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-417930843",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.23457726670854143,
+  "threshold": 0.37355682253837585,
+  "quality": 0.8990535736083984,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.0285,
+  "factors": {
+   "distance": 0.3785,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.2401939332485199,
+   0.13503782451152802
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-417946150",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.20893201239121983,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9052855968475342,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus zebra",
+  "priority": 1.0439,
+  "factors": {
+   "distance": 0.3939,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   -0.11665085703134537,
+   0.3122425973415375
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-418699132",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Felis catus",
+  "similarity": 0.1841554152483028,
+  "threshold": 0.524249255657196,
+  "quality": 0.6930395364761353,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.9610000000000001,
+  "factors": {
+   "distance": 0.311,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.22062058746814728,
+   -0.018005406484007835
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-418795981",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.24489486605117963,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9602633714675903,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8488,
+  "factors": {
+   "distance": 0.3988,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.28108373284339905,
+   -0.03615960478782654
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-419476760",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.17769514959168417,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9075645208358765,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8605,
+  "factors": {
+   "distance": 0.4105,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.23626422882080078,
+   0.10062708705663681
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-420016824",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.1346225391633143,
+  "threshold": 0.44178736209869385,
+  "quality": 0.9325061440467834,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8937999999999999,
+  "factors": {
+   "distance": 0.4438,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.2755141854286194,
+   -0.022778913378715515
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-420265237",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Lynx rufus",
+  "similarity": 0.1449037446995619,
+  "threshold": 0.44178736209869385,
+  "quality": 0.943435549736023,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8936999999999999,
+  "factors": {
+   "distance": 0.4437,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.32614418864250183,
+   0.04328697919845581
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-420913069",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Procyon lotor",
+  "similarity": 0.1551231536261946,
+  "threshold": 0.6353135108947754,
+  "quality": 0.9380649924278259,
+  "reasons": [
+   "Below local acceptance threshold"
+  ],
+  "external": "Equus quagga",
+  "priority": 0.8858999999999999,
+  "factors": {
+   "distance": 0.4359,
+   "disagreement": 0.0,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.24881477653980255,
+   -0.019877377897500992
+  ],
+  "membership": 1.0
+ },
+ {
+  "id": "image-421046421",
+  "crop": null,
+  "status": "held",
+  "truth": "Equus quagga",
+  "state": "unfamiliar",
+  "closest": "Canis latrans",
+  "similarity": 0.2291004823493254,
+  "threshold": 0.37355682253837585,
+  "quality": 0.9623076915740967,
+  "reasons": [
+   "Below local acceptance threshold",
+   "Classifier and prototype disagree"
+  ],
+  "external": "Equus quagga",
+  "priority": 1.058,
+  "factors": {
+   "distance": 0.408,
+   "disagreement": 0.2,
+   "unfamiliar": 0.25,
+   "repeat": 0.2
+  },
+  "cluster": 0,
+  "xy": [
+   0.29196810722351074,
+   -0.031556081026792526
+  ],
+  "membership": 1.0
+ }
+]

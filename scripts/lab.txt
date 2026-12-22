@@ -1,0 +1,14 @@
+tensorflow==2.20.0
+speciesnet==5.0.6
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.1.3
+protobuf>=5.28.3,<6
+onnx==1.17.0
+soundfile==0.13.1
+scipy
+fastapi
+uvicorn
+python-multipart
+psutil
+scikit-learn==1.6.1

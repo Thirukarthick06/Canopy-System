@@ -1,0 +1,39 @@
+#views{background:#e1ebe2;border-radius:14px;padding:5px;gap:5px}
+#views button{flex:1;min-width:145px}
+#lab>.row{margin:0 0 20px}
+main>div>section,.module{margin:20px 0}
+main{padding-bottom:46px}
+#notice{color:#943613}
+input:not([type=checkbox]):not([type=file]),select{padding:10px;border:1px solid #b8ccbf;border-radius:9px;max-width:100%;background:white;color:#214a3a}
+#record,.action{background:#186649;color:white}
+#spectrum{width:100%;margin-top:10px;border-radius:10px}
+#spectrumLabel,.caption{font-size:12px;color:#4b6659}
+.metrics,.gallery,.filters,.splitGrid{display:grid;gap:14px;margin:16px 0;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr))}
+.metrics>div,.tip,.candidate,.card{padding:16px;border-radius:14px;background:#edf5ed;min-width:0;overflow-wrap:anywhere}
+.metrics strong{display:block;font-size:25px;letter-spacing:-.6px}
+.metrics small,.card small{color:#456354}
+.tip{border-left:4px solid #458962;margin:12px 0}
+.tip.warn{background:#fff3de;border-color:#c99139}
+.tip p,.card p{margin:6px 0}
+.gallery{grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+.gallery img{height:170px;object-fit:contain;background:#183e33}
+.gallery audio{height:44px}
+.gallery article{background:#fff;border:1px solid #d7e1d9;border-radius:16px;padding:16px;overflow-wrap:anywhere}
+.gallery a,.module a{color:#126146}
+.heat{display:grid;grid-template-columns:105px repeat(10,minmax(45px,1fr));gap:3px;min-width:700px;align-items:center;text-align:center;font-size:12px}
+.heat button{font-size:12px;padding:7px 0;border-radius:4px}
+.heat button:focus,.heat button:hover{outline:2px solid #b67929}
+.heatScroll{max-height:420px;overflow:auto}
+#ghost select,.filters select{display:block;width:100%;margin:5px 0 0}
+#ghost article,#ghost .card{margin:10px 0}
+#ghost h3,.module h3{margin:16px 0 8px}
+.trendchart,.scatter{width:100%;display:block;max-height:260px}
+#ghost .splitGrid{grid-template-columns:1.2fr 1fr}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span,.badge{background:#e0eee5;border-radius:8px;padding:5px 9px;font-weight:600;color:#1b5441;font-size:13px}
+#field .scroll,#caseList{max-height:490px;overflow:auto}
+th{position:sticky;top:0}
+#field td:last-child{white-space:normal;min-width:250px}
+#field td{white-space:nowrap}
+#lab #evidence input{margin:4px}
+@media(max-width:740px){#ghost .splitGrid{grid-template-columns:1fr}#views button{min-width:125px;font-size:13px;padding:9px 4px}.filters{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:1fr 1fr}.metrics strong{font-size:20px}#views{margin:16px 0}}

@@ -1,5 +1,10 @@
 # Audio Module
 
+Current implementation · [backend/audio/perch_inference.py](../backend/audio/perch_inference.py) · [Final documentation](../docs/README.md)
+
+### Archived planning notes
+
+
 > **Species identification from environmental audio recordings**
 
 ---

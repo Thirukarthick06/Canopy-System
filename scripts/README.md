@@ -1,5 +1,10 @@
 # Scripts
 
+Current implementation · [scripts/env.ps1](../scripts/env.ps1) · [Final documentation](../docs/README.md)
+
+### Archived planning notes
+
+
 > **Utility and automation scripts**
 
 ---

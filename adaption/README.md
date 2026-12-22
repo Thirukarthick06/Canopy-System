@@ -1,5 +1,10 @@
 # Adaption Labs Integration
 
+Current implementation · [adaption/review.py](../adaption/review.py) · [Final documentation](../docs/README.md)
+
+### Archived planning notes
+
+
 > **External knowledge base integration and adaptive learning**
 
 ---

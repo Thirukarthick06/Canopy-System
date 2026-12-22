@@ -1,5 +1,10 @@
 # Shared Resources
 
+Current implementation · [backend/embeddings.py](../backend/embeddings.py) · [Final documentation](../docs/README.md)
+
+### Archived planning notes
+
+
 > **Common schemas, label mappings, and interface specifications**
 
 ---

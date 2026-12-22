@@ -1,5 +1,10 @@
 # Integration Module
 
+Current implementation · [backend/mission.py](../backend/mission.py) · [Final documentation](../docs/README.md)
+
+### Archived planning notes
+
+
 > **Multimodal fusion, metadata handling, and Adaption Labs integration**
 
 ---

@@ -1,0 +1,209 @@
+{
+  "sites": {
+    "original": 120,
+    "exact_duplicates": 0,
+    "missing": {
+      "site_id": 0,
+      "region": 0,
+      "elevation_m": 0,
+      "initial_canopy": 0,
+      "initial_isolation": 0,
+      "audit_cost": 0
+    },
+    "invalid": {
+      "elevation_m": 0,
+      "initial_canopy": 0,
+      "initial_isolation": 0,
+      "audit_cost": 0
+    },
+    "normalized": {
+      "site_id": 0,
+      "region": 0,
+      "elevation_m": 0,
+      "initial_canopy": 0,
+      "initial_isolation": 0,
+      "audit_cost": 0
+    },
+    "normalized_duplicates": 0,
+    "conflicting_rows": 0,
+    "conflicting_keys": [],
+    "clean": 120
+  },
+  "species": {
+    "original": 10,
+    "exact_duplicates": 0,
+    "missing": {
+      "species_id": 0,
+      "guild": 0,
+      "audio_suitability": 0,
+      "camera_suitability": 0,
+      "conservation_weight": 0
+    },
+    "invalid": {
+      "audio_suitability": 0,
+      "camera_suitability": 0,
+      "conservation_weight": 0
+    },
+    "normalized": {
+      "species_id": 0,
+      "guild": 10,
+      "audio_suitability": 0,
+      "camera_suitability": 0,
+      "conservation_weight": 0
+    },
+    "normalized_duplicates": 0,
+    "conflicting_rows": 0,
+    "conflicting_keys": [],
+    "clean": 10
+  },
+  "reference_occupancy": {
+    "original": 2400,
+    "exact_duplicates": 0,
+    "missing": {
+      "site_id": 0,
+      "species_id": 0,
+      "wave": 0,
+      "occupied": 0
+    },
+    "invalid": {
+      "occupied": 0
+    },
+    "normalized": {
+      "site_id": 0,
+      "species_id": 0,
+      "wave": 0,
+      "occupied": 0
+    },
+    "normalized_duplicates": 0,
+    "conflicting_rows": 0,
+    "conflicting_keys": [],
+    "clean": 2400
+  },
+  "habitat_by_wave": {
+    "original": 492,
+    "exact_duplicates": 12,
+    "missing": {
+      "site_id": 0,
+      "wave": 0,
+      "canopy_fraction": 6,
+      "fragmentation": 14,
+      "disturbance_index": 10,
+      "water_availability": 14
+    },
+    "invalid": {
+      "canopy_fraction": 4,
+      "fragmentation": 0,
+      "disturbance_index": 5,
+      "water_availability": 6
+    },
+    "normalized": {
+      "site_id": 16,
+      "wave": 9,
+      "canopy_fraction": 6,
+      "fragmentation": 14,
+      "disturbance_index": 10,
+      "water_availability": 14
+    },
+    "normalized_duplicates": 0,
+    "conflicting_rows": 0,
+    "conflicting_keys": [],
+    "clean": 480
+  },
+  "surveys": {
+    "original": 5864,
+    "exact_duplicates": 104,
+    "missing": {
+      "survey_id": 0,
+      "site_id": 0,
+      "wave": 0,
+      "replicate": 0,
+      "modality": 0,
+      "scheduled_minutes": 0,
+      "active_minutes": 57,
+      "noise_index": 129,
+      "obstruction_index": 153,
+      "rain_index": 139,
+      "firmware": 0,
+      "time_of_day": 0
+    },
+    "invalid": {
+      "replicate": 0,
+      "scheduled_minutes": 0,
+      "active_minutes": 0,
+      "noise_index": 37,
+      "obstruction_index": 39,
+      "rain_index": 34
+    },
+    "normalized": {
+      "survey_id": 98,
+      "site_id": 99,
+      "wave": 87,
+      "replicate": 0,
+      "modality": 5760,
+      "scheduled_minutes": 0,
+      "active_minutes": 57,
+      "noise_index": 129,
+      "obstruction_index": 153,
+      "rain_index": 139,
+      "firmware": 110,
+      "time_of_day": 5760
+    },
+    "normalized_duplicates": 0,
+    "conflicting_rows": 0,
+    "conflicting_keys": [],
+    "clean": 5760
+  },
+  "detector_outputs": {
+    "original": 58637,
+    "exact_duplicates": 1037,
+    "missing": {
+      "survey_id": 0,
+      "species_id": 0,
+      "reported_detection": 4702,
+      "model_score": 5078,
+      "event_count": 4695
+    },
+    "invalid": {
+      "reported_detection": 0,
+      "model_score": 455,
+      "event_count": 135
+    },
+    "normalized": {
+      "survey_id": 658,
+      "species_id": 715,
+      "reported_detection": 4913,
+      "model_score": 5078,
+      "event_count": 4695
+    },
+    "normalized_duplicates": 0,
+    "conflicting_rows": 0,
+    "conflicting_keys": [],
+    "clean": 57600
+  },
+  "coverage": {
+    "BLIND": {
+      "CENTRAL": 20,
+      "NORTH": 20,
+      "SOUTH": 20
+    },
+    "CAL": {
+      "CENTRAL": 20,
+      "NORTH": 20,
+      "SOUTH": 20
+    }
+  },
+  "duration": {
+    "invalid": 34,
+    "missing": 57,
+    "zero": 443
+  },
+  "orphan_detectors": 0,
+  "observations": {
+    "total": 57600,
+    "used": 51992,
+    "excluded": 5608,
+    "inactive_reports_ignored": 906,
+    "positive_effort_missing_detection": 268
+  },
+  "no_evidence_cells": 0
+}
